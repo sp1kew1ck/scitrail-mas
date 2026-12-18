@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import re
 from pathlib import Path
 
 from .bench import FAMILY_QUERIES, OPTIONS, PAPERS, PROTOCOL, ROLE_TEXT, SLOT_GUIDANCE, STEPS, SourceIndex, probe
@@ -182,9 +183,25 @@ def validate(case, key, answer, evidence, active):
     if type(value) not in (str, int, float, bool) or (type(value) is str and not value.strip()):
         return "missing_value"
     tags = answer.get("e")
-    if not isinstance(tags, list) or not tags or any(type(t) is not str or t not in evidence for t in tags):
+    if not isinstance(tags, list) or not tags:
         return "missing_evidence"
-    paths = {evidence[t]["path"] for t in tags}
+    anchors = []
+    for tag in tags:
+        if type(tag) is not str:
+            continue
+        if tag in evidence:
+            anchors.append(tag)
+            continue
+        match = re.fullmatch(r"(.+):(\d+)(?:-(\d+))?", tag)
+        if match:
+            path, first, last = match.groups()
+            low, high = int(first), int(last or first)
+            anchors.extend(t for t, chunk in evidence.items() if chunk["path"] == path
+                           and chunk["start"] <= low <= high <= chunk["end"])
+    if not anchors:
+        return "missing_evidence"
+    answer["e"] = list(dict.fromkeys(anchors))
+    paths = {evidence[t]["path"] for t in anchors}
     if paths <= {"case_readme.md", "README.md"} and key != "entry":
         return "documentation_only"
     if key == "method" and ("paper" not in paths or not paths - {"paper", "probe", "case_readme.md"}):
@@ -285,7 +302,7 @@ def run_case(case, mode, directory, models, selected):
         if trace.get("completed") and all((directory / f).exists() for f in (*RENDER_FILES, "facts.json")):
             return trace
         if trace["steps"]:
-            memory.resume(trace["steps"][-1]["memory"])
+            memory.resume(json.loads(compact(trace["steps"][-1]["memory"])))
             selected = trace["selected_flash"]
     wanted = trace["steps"][-1].get("requested", []) if trace["steps"] else []
     reviews = sum(len(s["calls"]) > 1 for s in trace["steps"])

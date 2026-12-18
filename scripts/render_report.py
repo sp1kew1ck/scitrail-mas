@@ -105,6 +105,8 @@ def report(metrics, analysis):
         section("问题定义",
             "读者常从 README 或默认配置进入科研代码。真正采用的模型可能由命令行、启动模式或 checkpoint 覆盖。另一个常见错误是把仓库中存在的实现写成目标配置实际启用的方法。",
             "输入范围由固定 commit 与实验命令共同限定。每条事实需要对应源码或探针证据。文档从同一事实表生成，运行验证声明细化到静态核对或配置探针。")
+        + section("相关任务",
+            "CodeWiki 研究整仓文档与架构图生成。MemDocAgent 把文档任务表述为沿依赖读取和更新共享记忆。SciCoQA 研究论文与代码差异，SA-Bench 将复现要求拆成可核验条目。本任务将这些问题放在已存在仓库的一条具体实验链路上，评测由配置范围、源码和受控观测共同限定。")
         + section("研究问题",
             "RQ1 询问按冲突升级的混合协作能在多少云端成本下达到怎样的任务成功率和记忆一致性。",
             "RQ2 询问事实替换后自动使依赖失效，能否减少图表与文档继续引用旧值。"),
@@ -121,13 +123,15 @@ def report(metrics, analysis):
             "案例中的过时说明是显式受控扰动。checkpoint 恢复用例使用小型元数据夹具，以隔离恢复配置规则。PyG 保存固定提交中有关的示例、算子与变换源码。",
             "运行时只提供任务、源码和有限探针。评分器单独加载金标准和阶段预期。每例预定义关键字段、可接受证据、必要图边和命令验证级别。")
         + section("验证范围",
-            "AST 探针重建参数声明或字面量配置，检查实际选择的路径。nanoGPT 另从模型 AST 找到 Block 构造，再以生效层数验证次数。该设计覆盖配置与代码链路，论文指标和完整训练的复现留待进一步实验。")))
+            "AST 探针重建参数声明或字面量配置，检查实际选择的路径。nanoGPT 另从模型 AST 找到 Block 构造，再以生效层数验证次数。该设计覆盖配置与代码链路，论文指标和完整训练的复现留待进一步实验。",
+            "论文方法按两项区分启用、未启用、部分实现和证据不足。例如词级语言模型同时含循环类与 Transformer。嵌入与输出共享权重的判定须检查实际实例化类及其参数。阶段标签用于确定某项事实在何时已经可以询证。")))
     ps.append(page(3, "多智能体协作与实验设计", "同一证据协议下比较模型策略和记忆修订。",
         section("三个协作角色",
             "勘查读取当前阶段的源码窗口并输出候选事实。核验把回答与可见证据、配置范围及探针结果对照。文档角色在写解释时引用已有事实版本。",
             "控制器限制当前上下文中能看到的事实和证据，保留完整的外部历史。局部窗口由固定关键词、阶段目标与前一步模型的补查请求确定。小模型先处理每一步。格式、证据或探针出现实质冲突时可升级，每例最多三次额外复核。")
         + section("事实与版本",
-            "事实键包含仓库提交、实验范围和字段，保存值、证据、版本和依赖。修订会撤销旧事实，并使依赖它的下游记录失效。消融关掉自动失效，保留相同事实写入和复核策略。"),
+            "事实键包含仓库提交、实验范围和字段，保存值、证据、版本和依赖。修订会撤销旧事实，并使依赖它的下游记录失效。消融关掉自动失效，保留相同事实写入和复核策略。",
+            "配置先从代码求解，再在模型阶段引入受控探针。如果证据支持改值，控制器写入新版本，旧版本与失败候选仍可从轨迹找到。证据不足时保留待核验状态，后续产物回查引用版本。"),
         section("四组对照",
             "全小使用本地 qwen3.8-27b。全大使用百炼 DeepSeek V4.1 Flash。混合由小模型首答、按证据升级。消融保持相同的混合路由并关掉依赖失效。",
             "四组共享相同阶段、可读证据、探针、角色指令和每例复核预算。各用例只运行一次。控制器按模型记录费用，推理使用低随机性配置。")
@@ -192,7 +196,7 @@ h1{font-size:22pt;line-height:1.24;margin:13mm 0 3mm;letter-spacing:.015em}
 h2{font-size:12.7pt;color:#126b64;margin:0 0 1.8mm}p{margin:0 0 3.7mm}h2:not(:first-child){margin-top:6mm}
 aside{background:#eaf4f3;border-left:2px solid #137c74;padding:4mm 5mm;margin-top:9mm}
 table{width:100%;border-collapse:collapse;margin-top:7mm;font-size:8.7pt}th,td{padding:1.8mm;border-bottom:1px solid #c9d6de;text-align:right}th{background:#eaf4f3;white-space:nowrap}td:first-child,th:first-child{text-align:left}
-figure{margin:6mm 0 0}img{width:100%;display:block}figcaption{font-size:8.6pt;color:#506276;text-align:center}
+figure{margin:5mm auto 0;width:91%}img{width:100%;display:block}figcaption{font-size:8.6pt;color:#506276;text-align:center}
 code{font-size:8.7pt;overflow-wrap:anywhere}a{color:#126b64}
 @media screen{.page{margin:10mm auto;box-shadow:0 5px 30px #97aeb7}}
 @media print{body{-webkit-print-color-adjust:exact;print-color-adjust:exact;background:white}}

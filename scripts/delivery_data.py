@@ -51,6 +51,8 @@ def main():
             "local_seconds": sum(v["seconds"] for k, v in tokens.items() if k.startswith("qwen")),
             "strong_call_ratio": data["strong_call_ratio"], "calls": data["calls"],
             "equivalent_cny": data["equivalent_cny"], "stale_refs": data["stale_refs"],
+            "api_payable_cny_estimate": 0,
+            "api_bill_verified": False,
             **{k: data["family_passes"][k] for k in ("nano", "wlm", "pyg")},
         })
     json_write(OUT / "metrics.json", metrics)

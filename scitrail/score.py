@@ -51,6 +51,15 @@ ANCHORS = {
     },
 }
 
+SYMBOL_ALIASES = {
+    "np.memmap": "memmap",
+    "numpy.memmap": "memmap",
+    "f.cross_entropy": "cross_entropy",
+    "torch.nn.functional.cross_entropy": "cross_entropy",
+    "nn.nllloss": "nllloss",
+    "torch.nn.nllloss": "nllloss",
+}
+
 
 def load_gold():
     return json.loads((BENCH / "gold.json").read_text(encoding="utf-8"))
@@ -63,6 +72,7 @@ def expected(case, gold):
 def equal(a, b):
     if type(a) is str and type(b) is str:
         a, b = a.lower(), b.lower()
+        a = SYMBOL_ALIASES.get(a.strip(), a)
         if "," in b:
             a, b = re.sub(r"\s+", "", a), re.sub(r"\s+", "", b)
         return a.strip() == b.strip()

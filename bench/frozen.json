@@ -22,10 +22,10 @@
   "pyproject.toml": "34570f6b26375eaf505bff7330857d521089c20cfccb02f2a877e4133965cd4d",
   "scitrail/__init__.py": "f70bccbf88f8c599be9e136b06af77d9bf0439474b57fb9ea5ec7c550ab8d08e",
   "scitrail/__main__.py": "3129adff95e0f38b87ab34cddfc27082c7892bcaec267ff5d40f160fdf55b44a",
-  "scitrail/bench.py": "cf0d0bcf9df12bdb764444ad2fed394643b870a6afae3c4e3de5b79d5e55b3dd",
+  "scitrail/bench.py": "35ac442a2cbb65f5f9f0e20328299cf8ca8a4ccb5782338e9d6c5a0211736860",
   "scitrail/cli.py": "08315e7fe08586789931e05b00697cc54206ae96fed31b2cffd91018fa7d856c",
-  "scitrail/engine.py": "b3fe39fcd4679bcaa0956600739da5f817b3d56d88262d2c0fe8b9d3fc9c5f2a",
+  "scitrail/engine.py": "bdd9f02235d6c41604b47843c5236d21bcbb580698b75dbd3591a674f6edbb4c",
   "scitrail/model.py": "f9116616cec792a222dad2582263dd1ca513e163a9346d2084a7a0d3f820dfa0",
-  "scitrail/score.py": "79b7b627db77b7e39eddca9a61512a7f8644bc15863cd0353eea7ba6b26637df",
+  "scitrail/score.py": "ad6fb877a9510e56298c5f743ce6fce4db9dedbbf880a5ead19f03da9bbbb834",
   "uv.lock": "1ddfd4063fe315833ec6d9075e723e947e19ed729254caf92a2ba3b51843d3bd"
 }

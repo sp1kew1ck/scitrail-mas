@@ -5,7 +5,7 @@ from pathlib import Path
 from scitrail.bench import FAMILY_QUERIES, STEPS, SourceIndex, load_cases, probe
 from scitrail.engine import Memory, json_write, render
 from scitrail.model import BACKUP, PRIMARY, Ledger, QuotaExhausted
-from scitrail.score import expected, load_gold, score_case
+from scitrail.score import equal, expected, load_gold, score_case
 
 
 class WorkflowTest(unittest.TestCase):
@@ -85,6 +85,11 @@ class WorkflowTest(unittest.TestCase):
         for c in cases:
             with self.subTest(case=c.id):
                 self.assertEqual(probe(c)["value"], self.gold[c.id]["config"])
+
+    def test_qualified_symbol_spellings(self):
+        self.assertTrue(equal("np.memmap", "memmap"))
+        self.assertTrue(equal("F.cross_entropy", "cross_entropy"))
+        self.assertFalse(equal("get_batch", "memmap"))
 
 
 if __name__ == "__main__":

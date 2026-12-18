@@ -3,14 +3,13 @@
 import argparse
 import ast
 import json
-import re
 import shlex
 from dataclasses import dataclass
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 BENCH = ROOT / "bench"
-PROTOCOL = "scitrail-1"
+PROTOCOL = "scitrail-2"
 
 FAMILIES = {
     "nano": ("karpathy/nanoGPT", "3adf61e154c3fe3fca428ad6bc3818b27a3b8291", ""),
@@ -50,7 +49,9 @@ FAMILY_QUERIES = {
         ("corpus = data.Corpus(", "class Corpus"), ("def batchify", "return data.to(device)"), ("def get_batch(", ".t().contiguous()"),
         ("model = TransformerModel", "model = RNNModel", "nn.GRU("), ("self.rnn(", "output = self.encoder", "generate_square"),
         ("nn.NLLLoss", "criterion(output"), ("torch.optim.AdamW", "optimizer.step()", "p.add_"),
-        ("torch.save", "default='model.pt'"), ("paper", "decoder.weight = self.encoder.weight", "generate_square", "model = TransformerModel"),
+        ("torch.save", "default='model.pt'"),
+        ("paper", "decoder.weight = self.encoder.weight", "self.input_emb = nn.Embedding",
+         "self.decoder = nn.Linear(ninp", "mask=self.src_mask", "model = TransformerModel"),
         ("probe", "parse_args()"), (), (),
     ),
     "pyg": (
@@ -79,10 +80,12 @@ OPTIONS = {
 
 SLOT_GUIDANCE = {
     "nano": {"data": "Identify the NumPy callable used to read the binary files inside the loader, excluding the surrounding batch function.",
-             "preprocess": "Find the local function that maps raw characters to integer IDs."},
+             "preprocess": "Find the local function that maps raw characters to integer IDs.",
+             "batch": "Determine dimensions of the input produced by torch.stack, in order."},
     "wlm": {"preprocess": "Find the function that rearranges the corpus into parallel sequence columns.",
+            "batch": "Determine the order after view followed by transpose. Report the layout before flattening the targets.",
             "model": "Report the top-level class instantiated by the training script. Its backbone can be internal.",
-            "method": "Compare against the selected class. RNN and Transformer definitions are separate alternatives."},
+            "method": "Compare against the selected class. RNN and Transformer are separate alternatives. Separate embedding and output weights mean no tying unless the selected path aliases their parameters."},
     "pyg": {"preprocess": "When a transform is applied to the graph after dataset retrieval, name that transform. Otherwise give the dataset transform."},
 }
 
@@ -273,4 +276,6 @@ class SourceIndex:
         if step in (7, 13):
             terms.append("probe")
         terms.extend(list(wanted)[:2])
-        return self.search(terms)
+        found = self.search(terms)
+        return {tag: item for tag, item in found.items()
+                if item["path"] != "probe" or step in (7, 13)}
