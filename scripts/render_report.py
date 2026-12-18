@@ -41,7 +41,7 @@ def chart(metrics):
             draw.line((x, y1, x, y1 + 9), fill="#4E6275", width=2)
             draw.text((x, y1 + 15), f"{xmax*j/4:.2f}", font=font(20), fill="#4E6275", anchor="mt")
         draw.line((x0, y0, x0, y1, x1, y1), fill="#7590A1", width=2)
-        for m in metrics:
+        for m in sorted(metrics, key=lambda row: row["mode"] != "ablation"):
             x = x0 + m["equivalent_cny"] / xmax * (x1 - x0)
             y = y1 - m[key] / local_max * (y1 - y0)
             color = colors[m["mode"]]
@@ -49,10 +49,12 @@ def chart(metrics):
             if shape == "large":
                 draw.rectangle((x-11, y-11, x+11, y+11), fill=color, outline="white", width=2)
             elif shape == "ablation":
-                draw.polygon([(x, y-14), (x+14, y), (x, y+14), (x-14, y)], fill=color, outline="white")
+                draw.polygon([(x, y-16), (x+16, y), (x, y+16), (x-16, y)], outline=color, width=3)
             else:
                 draw.ellipse((x-10, y-10, x+10, y+10), fill=color, outline="white", width=2)
-            ox, oy = (14, -22) if shape != "ablation" else (14, 19)
+            ox, oy = {
+                "small": (16, 0), "large": (-17, -20), "mixed": (18, 19), "ablation": (19, -18),
+            }[shape]
             if x > x1 - 80:
                 ox = -17
             draw.text((x + ox, y + oy), m["name"], font=font(19, True), fill=color,
@@ -89,6 +91,12 @@ def table(metrics):
     )
     return ('<table><thead><tr><th>组别</th><th>成功数</th><th>记忆 F1</th><th>总 Token</th>'
             '<th>云端 Token</th><th>强模型比例</th><th>折算</th></tr></thead><tbody>' + rows + '</tbody></table>')
+
+
+def families(metrics):
+    return "，".join(
+        f'{r["name"]} {r["nano"]}/{r["wlm"]}/{r["pyg"]}' for r in metrics
+    )
 
 
 def report(metrics, analysis):
@@ -167,6 +175,7 @@ def report(metrics, analysis):
         section("结论与局限",
             e(analysis["conclusion"]),
             "样本只有三个代码族、每例一次运行。结果受模型、证据检索窗口和案例口径影响。评分器对类型化字段和源码引用可自动复算，正文中的自由表述仍需要抽查。",
+            f'按 nanoGPT、词级语言模型、PyG 顺序列成功数，各代码族分母为 4。{families(metrics)}。',
             "运行验证以配置探针为主。后续可增加真实 checkpoint 和 CPU 单批前向，扩大动态事实的验证范围。")
         + section("复现实验",
             "使用仓库 README 中的 uv 命令执行测试、单例评分和总表复算。四组归档各含组级轨迹与每例完整输出。源码快照和评分输入可通过冻结清单校验。")

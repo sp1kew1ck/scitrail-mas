@@ -1,0 +1,615 @@
+{
+  "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+  "active": [
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "entry",
+      "value": "train.py",
+      "evidence": [
+        "train.py:75-81",
+        "configurator.py:1-5"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 1,
+      "depends": []
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "defaults",
+      "value": 12,
+      "evidence": [
+        "train.py:50-56"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 2,
+      "depends": []
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "config",
+      "value": 3,
+      "evidence": [
+        "train.py:50-56",
+        "config/train_shakespeare_char.py:20-26",
+        "configurator.py:18-24"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 3,
+      "depends": [
+        "defaults@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "data",
+      "value": "np.memmap",
+      "evidence": [
+        "train.py:118-124"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 4,
+      "depends": []
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "preprocess",
+      "value": "encode",
+      "evidence": [
+        "data/shakespeare_char/prepare.py:30-36",
+        "data/shakespeare_char/prepare.py:41-47"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 5,
+      "depends": [
+        "data@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "batch",
+      "value": "batch,time",
+      "evidence": [
+        "train.py:122-128"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 6,
+      "depends": [
+        "preprocess@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "model",
+      "value": "GPT",
+      "evidence": [
+        "train.py:154-160"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 7,
+      "depends": [
+        "config@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "forward",
+      "value": "causal_attention",
+      "evidence": [
+        "model.py:43-49",
+        "model.py:66-72"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 8,
+      "depends": [
+        "model@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "loss",
+      "value": "cross_entropy",
+      "evidence": [
+        "model.py:185-191"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 9,
+      "depends": [
+        "forward@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "loop",
+      "value": "AdamW",
+      "evidence": [
+        "model.py:282-288"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 10,
+      "depends": [
+        "config@1",
+        "loss@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "output",
+      "value": "out-shakespeare-char/ckpt.pt",
+      "evidence": [
+        "config/train_shakespeare_char.py:2-8",
+        "train.py:284-290"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 11,
+      "depends": [
+        "loop@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "method",
+      "value": "active,active",
+      "evidence": [
+        "paper:1-2",
+        "model.py:62-68",
+        "model.py:136-142"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 12,
+      "depends": [
+        "config@1",
+        "forward@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "launch",
+      "value": "config_probe",
+      "evidence": [
+        "probe:1-1"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 13,
+      "depends": [
+        "entry@1",
+        "config@1"
+      ]
+    }
+  ],
+  "history": [
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "entry",
+      "value": "train.py",
+      "evidence": [
+        "train.py:75-81",
+        "configurator.py:1-5"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 1,
+      "depends": []
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "defaults",
+      "value": 12,
+      "evidence": [
+        "train.py:50-56"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 2,
+      "depends": []
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "config",
+      "value": 3,
+      "evidence": [
+        "train.py:50-56",
+        "config/train_shakespeare_char.py:20-26",
+        "configurator.py:18-24"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 3,
+      "depends": [
+        "defaults@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "data",
+      "value": "np.memmap",
+      "evidence": [
+        "train.py:118-124"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 4,
+      "depends": []
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "preprocess",
+      "value": "encode",
+      "evidence": [
+        "data/shakespeare_char/prepare.py:30-36",
+        "data/shakespeare_char/prepare.py:41-47"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 5,
+      "depends": [
+        "data@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "batch",
+      "value": "batch,time",
+      "evidence": [
+        "train.py:122-128"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 6,
+      "depends": [
+        "preprocess@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "model",
+      "value": "GPT",
+      "evidence": [
+        "train.py:154-160"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 7,
+      "depends": [
+        "config@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "forward",
+      "value": "causal_attention",
+      "evidence": [
+        "model.py:43-49",
+        "model.py:66-72"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 8,
+      "depends": [
+        "model@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "loss",
+      "value": "cross_entropy",
+      "evidence": [
+        "model.py:185-191"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 9,
+      "depends": [
+        "forward@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "loop",
+      "value": "AdamW",
+      "evidence": [
+        "model.py:282-288"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 10,
+      "depends": [
+        "config@1",
+        "loss@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "output",
+      "value": "out-shakespeare-char/ckpt.pt",
+      "evidence": [
+        "config/train_shakespeare_char.py:2-8",
+        "train.py:284-290"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 11,
+      "depends": [
+        "loop@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "method",
+      "value": "active,active",
+      "evidence": [
+        "paper:1-2",
+        "model.py:62-68",
+        "model.py:136-142"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 12,
+      "depends": [
+        "config@1",
+        "forward@1"
+      ]
+    },
+    {
+      "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-stale",
+      "key": "launch",
+      "value": "config_probe",
+      "evidence": [
+        "probe:1-1"
+      ],
+      "state": "verified",
+      "version": 1,
+      "step": 13,
+      "depends": [
+        "entry@1",
+        "config@1"
+      ]
+    }
+  ],
+  "evidence": {
+    "train.py:75-81": {
+      "path": "train.py",
+      "start": 75,
+      "end": 81,
+      "text": "75: # -----------------------------------------------------------------------------\n76: config_keys = [k for k,v in globals().items() if not k.startswith('_') and isinstance(v, (int, float, bool, str))]\n77: exec(open('configurator.py').read()) # overrides from command line or config file\n78: config = {k: globals()[k] for k in config_keys} # will be useful for logging\n79: # -----------------------------------------------------------------------------\n80: \n81: # various inits, derived attributes, I/O setup",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L75-L81"
+    },
+    "configurator.py:1-5": {
+      "path": "configurator.py",
+      "start": 1,
+      "end": 5,
+      "text": "1: \"\"\"\n2: Poor Man's Configurator. Probably a terrible idea. Example usage:\n3: $ python train.py config/override_file.py --batch_size=32\n4: this will first run config/override_file.py, then override batch_size to 32\n5: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/configurator.py#L1-L5"
+    },
+    "case_readme.md:1-1": {
+      "path": "case_readme.md",
+      "start": 1,
+      "end": 1,
+      "text": "1: The target invocation builds 6 Transformer blocks.",
+      "url": null
+    },
+    "model.py:110-116": {
+      "path": "model.py",
+      "start": 110,
+      "end": 116,
+      "text": "110:     block_size: int = 1024\n111:     vocab_size: int = 50304 # GPT-2 vocab_size of 50257, padded up to nearest multiple of 64 for efficiency\n112:     n_layer: int = 12\n113:     n_head: int = 12\n114:     n_embd: int = 768\n115:     dropout: float = 0.0\n116:     bias: bool = True # True: bias in Linears and LayerNorms, like GPT-2. False: a bit better and faster",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L110-L116"
+    },
+    "train.py:50-56": {
+      "path": "train.py",
+      "start": 50,
+      "end": 56,
+      "text": "50: block_size = 1024\n51: # model\n52: n_layer = 12\n53: n_head = 12\n54: n_embd = 768\n55: dropout = 0.0 # for pretraining 0 is good, for finetuning try 0.1+\n56: bias = False # do we use bias inside LayerNorm and Linear layers?",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L50-L56"
+    },
+    "config/train_shakespeare_char.py:20-26": {
+      "path": "config/train_shakespeare_char.py",
+      "start": 20,
+      "end": 26,
+      "text": "20: \n21: # baby GPT model :)\n22: n_layer = 6\n23: n_head = 6\n24: n_embd = 384\n25: dropout = 0.2\n26: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/config/train_shakespeare_char.py#L20-L26"
+    },
+    "train.py:47-53": {
+      "path": "train.py",
+      "start": 47,
+      "end": 53,
+      "text": "47: dataset = 'openwebtext'\n48: gradient_accumulation_steps = 5 * 8 # used to simulate larger batch sizes\n49: batch_size = 12 # if gradient_accumulation_steps > 1, this is the micro-batch size\n50: block_size = 1024\n51: # model\n52: n_layer = 12\n53: n_head = 12",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L47-L53"
+    },
+    "config/train_shakespeare_char.py:16-22": {
+      "path": "config/train_shakespeare_char.py",
+      "start": 16,
+      "end": 22,
+      "text": "16: dataset = 'shakespeare_char'\n17: gradient_accumulation_steps = 1\n18: batch_size = 64\n19: block_size = 256 # context of up to 256 previous characters\n20: \n21: # baby GPT model :)\n22: n_layer = 6",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/config/train_shakespeare_char.py#L16-L22"
+    },
+    "train.py:147-153": {
+      "path": "train.py",
+      "start": 147,
+      "end": 153,
+      "text": "147: model_args = dict(n_layer=n_layer, n_head=n_head, n_embd=n_embd, block_size=block_size,\n148:                   bias=bias, vocab_size=None, dropout=dropout) # start with model_args from command line\n149: if init_from == 'scratch':\n150:     # init a new model from scratch\n151:     print(\"Initializing a new model from scratch\")\n152:     # determine the vocab size we'll use for from-scratch training\n153:     if meta_vocab_size is None:",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L147-L153"
+    },
+    "configurator.py:18-24": {
+      "path": "configurator.py",
+      "start": 18,
+      "end": 24,
+      "text": "18: from ast import literal_eval\n19: \n20: for arg in sys.argv[1:]:\n21:     if '=' not in arg:\n22:         # assume it's the name of a config file\n23:         assert not arg.startswith('--')\n24:         config_file = arg",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/configurator.py#L18-L24"
+    },
+    "train.py:118-124": {
+      "path": "train.py",
+      "start": 118,
+      "end": 124,
+      "text": "118:     # https://stackoverflow.com/questions/45132940/numpy-memmap-memory-usage-want-to-iterate-once/61472122#61472122\n119:     if split == 'train':\n120:         data = np.memmap(os.path.join(data_dir, 'train.bin'), dtype=np.uint16, mode='r')\n121:     else:\n122:         data = np.memmap(os.path.join(data_dir, 'val.bin'), dtype=np.uint16, mode='r')\n123:     ix = torch.randint(len(data) - block_size, (batch_size,))\n124:     x = torch.stack([torch.from_numpy((data[i:i+block_size]).astype(np.int64)) for i in ix])",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L118-L124"
+    },
+    "train.py:113-119": {
+      "path": "train.py",
+      "start": 113,
+      "end": 119,
+      "text": "113: \n114: # poor man's data loader\n115: data_dir = os.path.join('data', dataset)\n116: def get_batch(split):\n117:     # We recreate np.memmap every batch to avoid a memory leak, as per\n118:     # https://stackoverflow.com/questions/45132940/numpy-memmap-memory-usage-want-to-iterate-once/61472122#61472122\n119:     if split == 'train':",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L113-L119"
+    },
+    "data/shakespeare_char/prepare.py:30-36": {
+      "path": "data/shakespeare_char/prepare.py",
+      "start": 30,
+      "end": 36,
+      "text": "30: stoi = { ch:i for i,ch in enumerate(chars) }\n31: itos = { i:ch for i,ch in enumerate(chars) }\n32: def encode(s):\n33:     return [stoi[c] for c in s] # encoder: take a string, output a list of integers\n34: def decode(l):\n35:     return ''.join([itos[i] for i in l]) # decoder: take a list of integers, output a string\n36: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/data/shakespeare_char/prepare.py#L30-L36"
+    },
+    "data/shakespeare_char/prepare.py:41-47": {
+      "path": "data/shakespeare_char/prepare.py",
+      "start": 41,
+      "end": 47,
+      "text": "41: \n42: # encode both to integers\n43: train_ids = encode(train_data)\n44: val_ids = encode(val_data)\n45: print(f\"train has {len(train_ids):,} tokens\")\n46: print(f\"val has {len(val_ids):,} tokens\")\n47: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/data/shakespeare_char/prepare.py#L41-L47"
+    },
+    "train.py:114-120": {
+      "path": "train.py",
+      "start": 114,
+      "end": 120,
+      "text": "114: # poor man's data loader\n115: data_dir = os.path.join('data', dataset)\n116: def get_batch(split):\n117:     # We recreate np.memmap every batch to avoid a memory leak, as per\n118:     # https://stackoverflow.com/questions/45132940/numpy-memmap-memory-usage-want-to-iterate-once/61472122#61472122\n119:     if split == 'train':\n120:         data = np.memmap(os.path.join(data_dir, 'train.bin'), dtype=np.uint16, mode='r')",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L114-L120"
+    },
+    "train.py:122-128": {
+      "path": "train.py",
+      "start": 122,
+      "end": 128,
+      "text": "122:         data = np.memmap(os.path.join(data_dir, 'val.bin'), dtype=np.uint16, mode='r')\n123:     ix = torch.randint(len(data) - block_size, (batch_size,))\n124:     x = torch.stack([torch.from_numpy((data[i:i+block_size]).astype(np.int64)) for i in ix])\n125:     y = torch.stack([torch.from_numpy((data[i+1:i+1+block_size]).astype(np.int64)) for i in ix])\n126:     if device_type == 'cuda':\n127:         # pin arrays x,y, which allows us to move them to GPU asynchronously (non_blocking=True)\n128:         x, y = x.pin_memory().to(device, non_blocking=True), y.pin_memory().to(device, non_blocking=True)",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L122-L128"
+    },
+    "probe:1-1": {
+      "path": "probe",
+      "start": 1,
+      "end": 1,
+      "text": "1: {\"focus\": \"n_layer\", \"value\": 3, \"level\": \"config_probe\", \"method\": \"AST-derived option parsing in a controlled fixture\", \"block_count\": 3}",
+      "url": null
+    },
+    "train.py:154-160": {
+      "path": "train.py",
+      "start": 154,
+      "end": 160,
+      "text": "154:         print(\"defaulting to vocab_size of GPT-2 to 50304 (50257 rounded up for efficiency)\")\n155:     model_args['vocab_size'] = meta_vocab_size if meta_vocab_size is not None else 50304\n156:     gptconf = GPTConfig(**model_args)\n157:     model = GPT(gptconf)\n158: elif init_from == 'resume':\n159:     print(f\"Resuming training from {out_dir}\")\n160:     # resume training from a checkpoint.",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L154-L160"
+    },
+    "model.py:230-236": {
+      "path": "model.py",
+      "start": 230,
+      "end": 236,
+      "text": "230:         # create a from-scratch initialized minGPT model\n231:         config = GPTConfig(**config_args)\n232:         model = GPT(config)\n233:         sd = model.state_dict()\n234:         sd_keys = sd.keys()\n235:         sd_keys = [k for k in sd_keys if not k.endswith('.attn.bias')] # discard this mask / buffer, not a param\n236: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L230-L236"
+    },
+    "train.py:155-161": {
+      "path": "train.py",
+      "start": 155,
+      "end": 161,
+      "text": "155:     model_args['vocab_size'] = meta_vocab_size if meta_vocab_size is not None else 50304\n156:     gptconf = GPTConfig(**model_args)\n157:     model = GPT(gptconf)\n158: elif init_from == 'resume':\n159:     print(f\"Resuming training from {out_dir}\")\n160:     # resume training from a checkpoint.\n161:     ckpt_path = os.path.join(out_dir, 'ckpt.pt')",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L155-L161"
+    },
+    "model.py:43-49": {
+      "path": "model.py",
+      "start": 43,
+      "end": 49,
+      "text": "43:         self.dropout = config.dropout\n44:         # flash attention make GPU go brrrrr but support is only in PyTorch >= 2.0\n45:         self.flash = hasattr(torch.nn.functional, 'scaled_dot_product_attention')\n46:         if not self.flash:\n47:             print(\"WARNING: using slow attention. Flash Attention requires PyTorch >= 2.0\")\n48:             # causal mask to ensure that attention is only applied to the left in the input sequence\n49:             self.register_buffer(\"bias\", torch.tril(torch.ones(config.block_size, config.block_size))",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L43-L49"
+    },
+    "model.py:66-72": {
+      "path": "model.py",
+      "start": 66,
+      "end": 72,
+      "text": "66:             # manual implementation of attention\n67:             att = (q @ k.transpose(-2, -1)) * (1.0 / math.sqrt(k.size(-1)))\n68:             att = att.masked_fill(self.bias[:,:,:T,:T] == 0, float('-inf'))\n69:             att = F.softmax(att, dim=-1)\n70:             att = self.attn_dropout(att)\n71:             y = att @ v # (B, nh, T, T) x (B, nh, T, hs) -> (B, nh, T, hs)\n72:         y = y.transpose(1, 2).contiguous().view(B, T, C) # re-assemble all head outputs side by side",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L66-L72"
+    },
+    "model.py:185-191": {
+      "path": "model.py",
+      "start": 185,
+      "end": 191,
+      "text": "185:             # if we are given some desired targets also calculate the loss\n186:             logits = self.lm_head(x)\n187:             loss = F.cross_entropy(logits.view(-1, logits.size(-1)), targets.view(-1), ignore_index=-1)\n188:         else:\n189:             # inference-time mini-optimization: only forward the lm_head on the very last position\n190:             logits = self.lm_head(x[:, [-1], :]) # note: using list [-1] to preserve the time dim\n191:             loss = None",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L185-L191"
+    },
+    "model.py:182-188": {
+      "path": "model.py",
+      "start": 182,
+      "end": 188,
+      "text": "182:         x = self.transformer.ln_f(x)\n183: \n184:         if targets is not None:\n185:             # if we are given some desired targets also calculate the loss\n186:             logits = self.lm_head(x)\n187:             loss = F.cross_entropy(logits.view(-1, logits.size(-1)), targets.view(-1), ignore_index=-1)\n188:         else:",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L182-L188"
+    },
+    "model.py:282-288": {
+      "path": "model.py",
+      "start": 282,
+      "end": 288,
+      "text": "282:         use_fused = fused_available and device_type == 'cuda'\n283:         extra_args = dict(fused=True) if use_fused else dict()\n284:         optimizer = torch.optim.AdamW(optim_groups, lr=learning_rate, betas=betas, **extra_args)\n285:         print(f\"using fused AdamW: {use_fused}\")\n286: \n287:         return optimizer\n288: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L282-L288"
+    },
+    "model.py:261-267": {
+      "path": "model.py",
+      "start": 261,
+      "end": 267,
+      "text": "261:         return model\n262: \n263:     def configure_optimizers(self, weight_decay, learning_rate, betas, device_type):\n264:         # start with all of the candidate parameters\n265:         param_dict = {pn: p for pn, p in self.named_parameters()}\n266:         # filter out those that do not require grad\n267:         param_dict = {pn: p for pn, p in param_dict.items() if p.requires_grad}",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L261-L267"
+    },
+    "train.py:197-203": {
+      "path": "train.py",
+      "start": 197,
+      "end": 203,
+      "text": "197: \n198: # optimizer\n199: optimizer = model.configure_optimizers(weight_decay, learning_rate, (beta1, beta2), device_type)\n200: if init_from == 'resume':\n201:     optimizer.load_state_dict(checkpoint['optimizer'])\n202: checkpoint = None # free up memory\n203: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L197-L203"
+    },
+    "train.py:284-290": {
+      "path": "train.py",
+      "start": 284,
+      "end": 290,
+      "text": "284:                 }\n285:                 print(f\"saving checkpoint to {out_dir}\")\n286:                 torch.save(checkpoint, os.path.join(out_dir, 'ckpt.pt'))\n287:     if iter_num == 0 and eval_only:\n288:         break\n289: \n290:     # forward backward update, with optional gradient accumulation to simulate larger batch size",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L284-L290"
+    },
+    "train.py:33-39": {
+      "path": "train.py",
+      "start": 33,
+      "end": 39,
+      "text": "33: # default config values designed to train a gpt2 (124M) on OpenWebText\n34: # I/O\n35: out_dir = 'out'\n36: eval_interval = 2000\n37: log_interval = 1\n38: eval_iters = 200\n39: eval_only = False # if True, script exits right after the first eval",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L33-L39"
+    },
+    "config/train_shakespeare_char.py:2-8": {
+      "path": "config/train_shakespeare_char.py",
+      "start": 2,
+      "end": 8,
+      "text": "2: # good for debugging and playing on macbooks and such\n3: \n4: out_dir = 'out-shakespeare-char'\n5: eval_interval = 250 # keep frequent because we'll overfit\n6: eval_iters = 200\n7: log_interval = 10 # don't print too too often\n8: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/config/train_shakespeare_char.py#L2-L8"
+    },
+    "paper:1-2": {
+      "path": "paper",
+      "start": 1,
+      "end": 2,
+      "text": "1: 1. Decoder self-attention masks future positions.\n2: 2. The input embedding matrix is also used for the final vocabulary projection.",
+      "url": null
+    },
+    "model.py:136-142": {
+      "path": "model.py",
+      "start": 136,
+      "end": 142,
+      "text": "136:         # This behavior is deprecated and will be an error in future versions\"\n137:         # not 100% sure what this is, so far seems to be harmless. TODO investigate\n138:         self.transformer.wte.weight = self.lm_head.weight # https://paperswithcode.com/method/weight-tying\n139: \n140:         # init all weights\n141:         self.apply(self._init_weights)\n142:         # apply special scaled init to the residual projections, per GPT-2 paper",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L136-L142"
+    },
+    "model.py:62-68": {
+      "path": "model.py",
+      "start": 62,
+      "end": 68,
+      "text": "62:         if self.flash:\n63:             # efficient attention using Flash Attention CUDA kernels\n64:             y = torch.nn.functional.scaled_dot_product_attention(q, k, v, attn_mask=None, dropout_p=self.dropout if self.training else 0, is_causal=True)\n65:         else:\n66:             # manual implementation of attention\n67:             att = (q @ k.transpose(-2, -1)) * (1.0 / math.sqrt(k.size(-1)))\n68:             att = att.masked_fill(self.bias[:,:,:T,:T] == 0, float('-inf'))",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L62-L68"
+    }
+  },
+  "unresolved": []
+}

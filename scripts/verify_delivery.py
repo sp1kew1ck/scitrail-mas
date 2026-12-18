@@ -1,5 +1,6 @@
 """Validate final counts and common document package invariants."""
 import json
+import hashlib
 import subprocess
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -23,9 +24,15 @@ def main():
         assert {x["case"]["id"] for x in summary["cases"]} == reference
         assert all(len(x["steps"]) == 15 for x in summary["cases"])
         for case in summary["cases"]:
-            trace = load(RUNS / mode / case["file"])
+            trace_path = RUNS / mode / case["file"]
+            trace = load(trace_path)
             assert trace["completed"] and len(trace["steps"]) == 15
             assert trace["mode"] == mode
+            assert [step["step"] for step in trace["steps"]] == list(range(1, 16))
+            assert trace["snapshot_steps"] == [3, 6, 9, 12, 15]
+            actual = hashlib.sha256(trace_path.read_bytes().replace(b"\r\n", b"\n")).hexdigest()
+            assert actual == case["sha256_lf"]
+    assert len(load(OUT / "analysis.json")["failures"]) >= 2
     with ZipFile(OUT / "Scitrail-MAS.pptx") as presentation:
         for i in range(1, 9):
             xml = ET.fromstring(presentation.read(f"ppt/slides/slide{i}.xml"))

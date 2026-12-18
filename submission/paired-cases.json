@@ -1,0 +1,266 @@
+{
+  "nano-causal": {
+    "ablation": {
+      "success": true,
+      "memory_f1": 1.0,
+      "stale_ref_count": 0
+    },
+    "large": {
+      "success": true,
+      "memory_f1": 1.0,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": true,
+      "memory_f1": 1.0,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": true,
+      "memory_f1": 1.0,
+      "stale_ref_count": 0
+    }
+  },
+  "nano-override": {
+    "ablation": {
+      "success": true,
+      "memory_f1": 1.0,
+      "stale_ref_count": 0
+    },
+    "large": {
+      "success": true,
+      "memory_f1": 1.0,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": false,
+      "memory_f1": 0.9833043478260869,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": false,
+      "memory_f1": 0.9833043478260869,
+      "stale_ref_count": 0
+    }
+  },
+  "nano-resume": {
+    "ablation": {
+      "success": false,
+      "memory_f1": 0.9,
+      "stale_ref_count": 3
+    },
+    "large": {
+      "success": true,
+      "memory_f1": 0.9,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": false,
+      "memory_f1": 0.9,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": false,
+      "memory_f1": 0.9,
+      "stale_ref_count": 0
+    }
+  },
+  "nano-stale": {
+    "ablation": {
+      "success": true,
+      "memory_f1": 1.0,
+      "stale_ref_count": 0
+    },
+    "large": {
+      "success": true,
+      "memory_f1": 1.0,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": true,
+      "memory_f1": 1.0,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": true,
+      "memory_f1": 1.0,
+      "stale_ref_count": 0
+    }
+  },
+  "pyg-gdc": {
+    "ablation": {
+      "success": false,
+      "memory_f1": 0.9651515151515152,
+      "stale_ref_count": 0
+    },
+    "large": {
+      "success": false,
+      "memory_f1": 0.9679487179487178,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": false,
+      "memory_f1": 0.8747474747474747,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": false,
+      "memory_f1": 0.8747474747474747,
+      "stale_ref_count": 0
+    }
+  },
+  "pyg-norm": {
+    "ablation": {
+      "success": false,
+      "memory_f1": 0.8804545454545455,
+      "stale_ref_count": 0
+    },
+    "large": {
+      "success": false,
+      "memory_f1": 0.9533578237619158,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": false,
+      "memory_f1": 0.8804545454545455,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": false,
+      "memory_f1": 0.9335769090244794,
+      "stale_ref_count": 0
+    }
+  },
+  "pyg-override": {
+    "ablation": {
+      "success": false,
+      "memory_f1": 0.9021597967250141,
+      "stale_ref_count": 0
+    },
+    "large": {
+      "success": false,
+      "memory_f1": 0.9533578237619158,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": false,
+      "memory_f1": 0.9021597967250141,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": false,
+      "memory_f1": 0.9021597967250141,
+      "stale_ref_count": 0
+    }
+  },
+  "pyg-stale": {
+    "ablation": {
+      "success": false,
+      "memory_f1": 0.8404634581105169,
+      "stale_ref_count": 0
+    },
+    "large": {
+      "success": false,
+      "memory_f1": 0.8600734712857475,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": false,
+      "memory_f1": 0.8404634581105169,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": false,
+      "memory_f1": 0.8404634581105169,
+      "stale_ref_count": 0
+    }
+  },
+  "wlm-adamw": {
+    "ablation": {
+      "success": false,
+      "memory_f1": 0.8230458033015579,
+      "stale_ref_count": 0
+    },
+    "large": {
+      "success": false,
+      "memory_f1": 0.8230458033015579,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": false,
+      "memory_f1": 0.8230458033015579,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": false,
+      "memory_f1": 0.8230458033015579,
+      "stale_ref_count": 0
+    }
+  },
+  "wlm-override": {
+    "ablation": {
+      "success": false,
+      "memory_f1": 0.9358974358974359,
+      "stale_ref_count": 0
+    },
+    "large": {
+      "success": true,
+      "memory_f1": 0.8266821669379214,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": false,
+      "memory_f1": 0.9358974358974359,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": false,
+      "memory_f1": 0.9358974358974359,
+      "stale_ref_count": 0
+    }
+  },
+  "wlm-stale": {
+    "ablation": {
+      "success": true,
+      "memory_f1": 0.9679487179487178,
+      "stale_ref_count": 0
+    },
+    "large": {
+      "success": true,
+      "memory_f1": 0.9199665194140897,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": true,
+      "memory_f1": 0.9097668997668997,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": false,
+      "memory_f1": 0.9358974358974359,
+      "stale_ref_count": 0
+    }
+  },
+  "wlm-tied": {
+    "ablation": {
+      "success": false,
+      "memory_f1": 0.9499130434782609,
+      "stale_ref_count": 0
+    },
+    "large": {
+      "success": true,
+      "memory_f1": 0.9679487179487178,
+      "stale_ref_count": 0
+    },
+    "mixed": {
+      "success": false,
+      "memory_f1": 0.9833043478260869,
+      "stale_ref_count": 0
+    },
+    "small": {
+      "success": false,
+      "memory_f1": 0.9679487179487178,
+      "stale_ref_count": 0
+    }
+  }
+}

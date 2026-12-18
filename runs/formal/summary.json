@@ -1,0 +1,3368 @@
+{
+  "split": "formal",
+  "modes": {
+    "ablation": {
+      "finished": 12,
+      "planned": 12,
+      "passed": 4,
+      "success_rate": 0.3333333333333333,
+      "memory_f1": 0.9304195263389636,
+      "all_fact_recall": 0.8653846153846154,
+      "graph_f1": 0.8854166666666666,
+      "stale_refs": 3,
+      "strong_call_ratio": 0.12195121951219512,
+      "calls": 205,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 89386,
+          "output": 7299,
+          "total": 96685,
+          "cached_input": 19589,
+          "calls": 180,
+          "seconds": 2433.585,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 12119,
+          "output": 985,
+          "total": 13104,
+          "cached_input": 11264,
+          "calls": 25,
+          "seconds": 23.196,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "equivalent_cny": 0.032118,
+      "family_passes": {
+        "nano": 3,
+        "pyg": 0,
+        "wlm": 1
+      }
+    },
+    "large": {
+      "finished": 12,
+      "planned": 12,
+      "passed": 7,
+      "success_rate": 0.5833333333333334,
+      "memory_f1": 0.9310317536967153,
+      "all_fact_recall": 0.9102564102564102,
+      "graph_f1": 0.9479166666666666,
+      "stale_refs": 0,
+      "strong_call_ratio": 1.0,
+      "calls": 193,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 92278,
+          "output": 6605,
+          "total": 98883,
+          "cached_input": 22272,
+          "calls": 193,
+          "seconds": 167.385,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "equivalent_cny": 0.237396,
+      "family_passes": {
+        "nano": 4,
+        "pyg": 0,
+        "wlm": 3
+      }
+    },
+    "mixed": {
+      "finished": 12,
+      "planned": 12,
+      "passed": 3,
+      "success_rate": 0.25,
+      "memory_f1": 0.9194286758046348,
+      "all_fact_recall": 0.858974358974359,
+      "graph_f1": 0.8854166666666666,
+      "stale_refs": 0,
+      "strong_call_ratio": 0.12195121951219512,
+      "calls": 205,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 89316,
+          "output": 7274,
+          "total": 96590,
+          "cached_input": 15887,
+          "calls": 180,
+          "seconds": 1398.958,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 12119,
+          "output": 971,
+          "total": 13090,
+          "cached_input": 4480,
+          "calls": 25,
+          "seconds": 23.485,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "equivalent_cny": 0.032006,
+      "family_passes": {
+        "nano": 2,
+        "pyg": 0,
+        "wlm": 1
+      }
+    },
+    "small": {
+      "finished": 12,
+      "planned": 12,
+      "passed": 2,
+      "success_rate": 0.16666666666666666,
+      "memory_f1": 0.9247534482898933,
+      "all_fact_recall": 0.858974358974359,
+      "graph_f1": 0.9136904761904762,
+      "stale_refs": 0,
+      "strong_call_ratio": 0.0,
+      "calls": 205,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 102147,
+          "output": 8554,
+          "total": 110701,
+          "cached_input": 54933,
+          "calls": 205,
+          "seconds": 2641.802,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "equivalent_cny": 0.0,
+      "family_passes": {
+        "nano": 2,
+        "pyg": 0,
+        "wlm": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "case": "nano-causal",
+      "family": "nano",
+      "mode": "ablation",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 1.0,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8342,
+          "output": 679,
+          "total": 9021,
+          "cached_input": 1404,
+          "calls": 15,
+          "seconds": 212.46699999999998,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1015,
+          "output": 70,
+          "total": 1085,
+          "cached_input": 960,
+          "calls": 2,
+          "seconds": 1.8279999999999998,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-override",
+      "family": "nano",
+      "mode": "ablation",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 1.0,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8182,
+          "output": 568,
+          "total": 8750,
+          "cached_input": 1302,
+          "calls": 15,
+          "seconds": 209.74800000000005,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1015,
+          "output": 74,
+          "total": 1089,
+          "cached_input": 960,
+          "calls": 2,
+          "seconds": 1.922,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-resume",
+      "family": "nano",
+      "mode": "ablation",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": false,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 0.6666666666666666,
+        "6": 0.8333333333333334,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 0.9,
+      "stale": {
+        "overview.md": [
+          "config@1"
+        ],
+        "runbook.md": [
+          "config@1"
+        ],
+        "architecture.mmd": [
+          "config@1"
+        ]
+      },
+      "malformed": {
+        "overview.md": [
+          "missing config@2"
+        ],
+        "runbook.md": [
+          "missing config@2"
+        ],
+        "architecture.mmd": [
+          "missing config@2"
+        ]
+      },
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8627,
+          "output": 632,
+          "total": 9259,
+          "cached_input": 1503,
+          "calls": 15,
+          "seconds": 209.85800000000003,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 621,
+          "output": 51,
+          "total": 672,
+          "cached_input": 576,
+          "calls": 1,
+          "seconds": 0.953,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-stale",
+      "family": "nano",
+      "mode": "ablation",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 1.0,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8363,
+          "output": 641,
+          "total": 9004,
+          "cached_input": 1503,
+          "calls": 15,
+          "seconds": 207.73399999999995,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1015,
+          "output": 86,
+          "total": 1101,
+          "cached_input": 960,
+          "calls": 2,
+          "seconds": 1.858,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-gdc",
+      "family": "pyg",
+      "mode": "ablation",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.9090909090909091,
+        "15": 0.9166666666666666
+      },
+      "memory_f1": 0.9651515151515152,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 6442,
+          "output": 591,
+          "total": 7033,
+          "cached_input": 1442,
+          "calls": 15,
+          "seconds": 198.18900000000002,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1281,
+          "output": 94,
+          "total": 1375,
+          "cached_input": 960,
+          "calls": 3,
+          "seconds": 2.593,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 4,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-norm",
+      "family": "pyg",
+      "mode": "ablation",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": false,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.9090909090909091,
+        "9": 0.875,
+        "12": 0.8,
+        "15": 0.8181818181818182
+      },
+      "memory_f1": 0.8804545454545455,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.5,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 6532,
+          "output": 550,
+          "total": 7082,
+          "cached_input": 1404,
+          "calls": 15,
+          "seconds": 202.282,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1260,
+          "output": 98,
+          "total": 1358,
+          "cached_input": 1216,
+          "calls": 3,
+          "seconds": 2.327,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 5,
+        "missing_value": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-override",
+      "family": "pyg",
+      "mode": "ablation",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": false,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.9090909090909091,
+        "9": 0.875,
+        "12": 0.8571428571428571,
+        "15": 0.8695652173913043
+      },
+      "memory_f1": 0.9021597967250141,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.5,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 6496,
+          "output": 558,
+          "total": 7054,
+          "cached_input": 1328,
+          "calls": 15,
+          "seconds": 199.565,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1213,
+          "output": 123,
+          "total": 1336,
+          "cached_input": 1152,
+          "calls": 3,
+          "seconds": 2.936,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 4,
+        "missing_value": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-stale",
+      "family": "pyg",
+      "mode": "ablation",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": false,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.7272727272727273,
+        "9": 0.8235294117647058,
+        "12": 0.8181818181818182,
+        "15": 0.8333333333333334
+      },
+      "memory_f1": 0.8404634581105169,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 6396,
+          "output": 593,
+          "total": 6989,
+          "cached_input": 1103,
+          "calls": 15,
+          "seconds": 197.863,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1209,
+          "output": 124,
+          "total": 1333,
+          "cached_input": 1152,
+          "calls": 3,
+          "seconds": 3.0780000000000003,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 2,
+        "missing_value": 2,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-adamw",
+      "family": "wlm",
+      "mode": "ablation",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": false,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": false,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 0.8,
+        "6": 0.9090909090909091,
+        "9": 0.8235294117647058,
+        "12": 0.782608695652174,
+        "15": 0.8
+      },
+      "memory_f1": 0.8230458033015579,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7332,
+          "output": 603,
+          "total": 7935,
+          "cached_input": 1204,
+          "calls": 15,
+          "seconds": 191.40799999999996,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 604,
+          "output": 32,
+          "total": 636,
+          "cached_input": 576,
+          "calls": 1,
+          "seconds": 0.968,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_value": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-override",
+      "family": "wlm",
+      "mode": "ablation",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.8333333333333334,
+        "15": 0.8461538461538461
+      },
+      "memory_f1": 0.9358974358974359,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7549,
+          "output": 666,
+          "total": 8215,
+          "cached_input": 1002,
+          "calls": 15,
+          "seconds": 200.095,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 488,
+          "output": 30,
+          "total": 518,
+          "cached_input": 448,
+          "calls": 1,
+          "seconds": 0.968,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-stale",
+      "family": "wlm",
+      "mode": "ablation",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.9166666666666666,
+        "15": 0.9230769230769231
+      },
+      "memory_f1": 0.9679487179487178,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7539,
+          "output": 623,
+          "total": 8162,
+          "cached_input": 1202,
+          "calls": 15,
+          "seconds": 193.59400000000002,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1253,
+          "output": 92,
+          "total": 1345,
+          "cached_input": 1216,
+          "calls": 2,
+          "seconds": 1.8279999999999998,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-tied",
+      "family": "wlm",
+      "mode": "ablation",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.8695652173913043,
+        "15": 0.88
+      },
+      "memory_f1": 0.9499130434782609,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7586,
+          "output": 595,
+          "total": 8181,
+          "cached_input": 5192,
+          "calls": 15,
+          "seconds": 210.78200000000004,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1145,
+          "output": 111,
+          "total": 1256,
+          "cached_input": 1088,
+          "calls": 2,
+          "seconds": 1.9369999999999998,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_value": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-causal",
+      "family": "nano",
+      "mode": "large",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 1.0,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 15,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 7889,
+          "output": 495,
+          "total": 8384,
+          "cached_input": 1664,
+          "calls": 15,
+          "seconds": 12.749,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {},
+      "switches": []
+    },
+    {
+      "case": "nano-override",
+      "family": "nano",
+      "mode": "large",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 1.0,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 8426,
+          "output": 551,
+          "total": 8977,
+          "cached_input": 1856,
+          "calls": 16,
+          "seconds": 14.248999999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-resume",
+      "family": "nano",
+      "mode": "large",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 0.6666666666666666,
+        "6": 0.8333333333333334,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 0.9,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 15,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 8326,
+          "output": 497,
+          "total": 8823,
+          "cached_input": 2176,
+          "calls": 15,
+          "seconds": 13.017999999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {},
+      "switches": []
+    },
+    {
+      "case": "nano-stale",
+      "family": "nano",
+      "mode": "large",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 1.0,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 15,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 7909,
+          "output": 488,
+          "total": 8397,
+          "cached_input": 1664,
+          "calls": 15,
+          "seconds": 12.529,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {},
+      "switches": []
+    },
+    {
+      "case": "pyg-gdc",
+      "family": "pyg",
+      "mode": "large",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.9166666666666666,
+        "15": 0.9230769230769231
+      },
+      "memory_f1": 0.9679487179487178,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 6763,
+          "output": 529,
+          "total": 7292,
+          "cached_input": 1856,
+          "calls": 16,
+          "seconds": 13.155999999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-norm",
+      "family": "pyg",
+      "mode": "large",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.9090909090909091,
+        "9": 0.9411764705882353,
+        "12": 0.9565217391304348,
+        "15": 0.96
+      },
+      "memory_f1": 0.9533578237619158,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 17,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 7305,
+          "output": 608,
+          "total": 7913,
+          "cached_input": 1984,
+          "calls": 17,
+          "seconds": 15.268,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_value": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-override",
+      "family": "pyg",
+      "mode": "large",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.9090909090909091,
+        "9": 0.9411764705882353,
+        "12": 0.9565217391304348,
+        "15": 0.96
+      },
+      "memory_f1": 0.9533578237619158,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 17,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 7208,
+          "output": 593,
+          "total": 7801,
+          "cached_input": 2368,
+          "calls": 17,
+          "seconds": 15.205,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_value": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-stale",
+      "family": "pyg",
+      "mode": "large",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": false,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.7272727272727273,
+        "9": 0.8235294117647058,
+        "12": 0.8695652173913043,
+        "15": 0.88
+      },
+      "memory_f1": 0.8600734712857475,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 17,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 7071,
+          "output": 629,
+          "total": 7700,
+          "cached_input": 1088,
+          "calls": 17,
+          "seconds": 15.213999999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_value": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-adamw",
+      "family": "wlm",
+      "mode": "large",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": false,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": false,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 0.8,
+        "6": 0.9090909090909091,
+        "9": 0.8235294117647058,
+        "12": 0.782608695652174,
+        "15": 0.8
+      },
+      "memory_f1": 0.8230458033015579,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 7621,
+          "output": 482,
+          "total": 8103,
+          "cached_input": 1856,
+          "calls": 16,
+          "seconds": 12.857999999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_value": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-override",
+      "family": "wlm",
+      "mode": "large",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": false,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.7272727272727273,
+        "9": 0.8235294117647058,
+        "12": 0.782608695652174,
+        "15": 0.8
+      },
+      "memory_f1": 0.8266821669379214,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 7597,
+          "output": 542,
+          "total": 8139,
+          "cached_input": 1856,
+          "calls": 16,
+          "seconds": 13.814000000000002,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_value": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-stale",
+      "family": "wlm",
+      "mode": "large",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": false,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.9090909090909091,
+        "9": 0.9411764705882353,
+        "12": 0.8695652173913043,
+        "15": 0.88
+      },
+      "memory_f1": 0.9199665194140897,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 8051,
+          "output": 656,
+          "total": 8707,
+          "cached_input": 1984,
+          "calls": 17,
+          "seconds": 15.106,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 2,
+        "missing_value": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-tied",
+      "family": "wlm",
+      "mode": "large",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.9166666666666666,
+        "15": 0.9230769230769231
+      },
+      "memory_f1": 0.9679487179487178,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "deepseek-v4.1-flash-1017": {
+          "input": 8112,
+          "output": 535,
+          "total": 8647,
+          "cached_input": 1920,
+          "calls": 16,
+          "seconds": 14.219000000000001,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-causal",
+      "family": "nano",
+      "mode": "mixed",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 1.0,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8342,
+          "output": 660,
+          "total": 9002,
+          "cached_input": 1503,
+          "calls": 15,
+          "seconds": 116.12599999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1015,
+          "output": 74,
+          "total": 1089,
+          "cached_input": 256,
+          "calls": 2,
+          "seconds": 1.5939999999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-override",
+      "family": "nano",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.9565217391304348,
+        "15": 0.96
+      },
+      "memory_f1": 0.9833043478260869,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8158,
+          "output": 568,
+          "total": 8726,
+          "cached_input": 1405,
+          "calls": 15,
+          "seconds": 119.85800000000002,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1015,
+          "output": 66,
+          "total": 1081,
+          "cached_input": 256,
+          "calls": 2,
+          "seconds": 1.7810000000000001,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-resume",
+      "family": "nano",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": false,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 0.6666666666666666,
+        "6": 0.8333333333333334,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 0.9,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8627,
+          "output": 633,
+          "total": 9260,
+          "cached_input": 1503,
+          "calls": 15,
+          "seconds": 122.79899999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 621,
+          "output": 46,
+          "total": 667,
+          "cached_input": 128,
+          "calls": 1,
+          "seconds": 1.203,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-stale",
+      "family": "nano",
+      "mode": "mixed",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 1.0,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8363,
+          "output": 633,
+          "total": 8996,
+          "cached_input": 1304,
+          "calls": 15,
+          "seconds": 119.37500000000004,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1015,
+          "output": 62,
+          "total": 1077,
+          "cached_input": 256,
+          "calls": 2,
+          "seconds": 1.8439999999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-gdc",
+      "family": "pyg",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.8333333333333334,
+        "9": 0.8888888888888888,
+        "12": 0.8181818181818182,
+        "15": 0.8333333333333334
+      },
+      "memory_f1": 0.8747474747474747,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 6440,
+          "output": 578,
+          "total": 7018,
+          "cached_input": 1126,
+          "calls": 15,
+          "seconds": 113.875,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1281,
+          "output": 101,
+          "total": 1382,
+          "cached_input": 384,
+          "calls": 3,
+          "seconds": 2.423,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 4,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-norm",
+      "family": "pyg",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": false,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.9090909090909091,
+        "9": 0.875,
+        "12": 0.8,
+        "15": 0.8181818181818182
+      },
+      "memory_f1": 0.8804545454545455,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.5,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 6532,
+          "output": 531,
+          "total": 7063,
+          "cached_input": 1305,
+          "calls": 15,
+          "seconds": 108.14099999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1260,
+          "output": 113,
+          "total": 1373,
+          "cached_input": 384,
+          "calls": 3,
+          "seconds": 3.734,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 5,
+        "missing_value": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-override",
+      "family": "pyg",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": false,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.9090909090909091,
+        "9": 0.875,
+        "12": 0.8571428571428571,
+        "15": 0.8695652173913043
+      },
+      "memory_f1": 0.9021597967250141,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.5,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 6496,
+          "output": 558,
+          "total": 7054,
+          "cached_input": 1128,
+          "calls": 15,
+          "seconds": 115.57799999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1213,
+          "output": 107,
+          "total": 1320,
+          "cached_input": 384,
+          "calls": 3,
+          "seconds": 2.9690000000000003,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 4,
+        "missing_value": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-stale",
+      "family": "pyg",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": false,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.7272727272727273,
+        "9": 0.8235294117647058,
+        "12": 0.8181818181818182,
+        "15": 0.8333333333333334
+      },
+      "memory_f1": 0.8404634581105169,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 6396,
+          "output": 593,
+          "total": 6989,
+          "cached_input": 1305,
+          "calls": 15,
+          "seconds": 109.11099999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1209,
+          "output": 128,
+          "total": 1337,
+          "cached_input": 512,
+          "calls": 3,
+          "seconds": 2.7329999999999997,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 2,
+        "missing_value": 2,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-adamw",
+      "family": "wlm",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": false,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": false,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 0.8,
+        "6": 0.9090909090909091,
+        "9": 0.8235294117647058,
+        "12": 0.782608695652174,
+        "15": 0.8
+      },
+      "memory_f1": 0.8230458033015579,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7332,
+          "output": 603,
+          "total": 7935,
+          "cached_input": 1302,
+          "calls": 15,
+          "seconds": 118.705,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 604,
+          "output": 32,
+          "total": 636,
+          "cached_input": 576,
+          "calls": 1,
+          "seconds": 0.734,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_value": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-override",
+      "family": "wlm",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.8333333333333334,
+        "15": 0.8461538461538461
+      },
+      "memory_f1": 0.9358974358974359,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7549,
+          "output": 668,
+          "total": 8217,
+          "cached_input": 1101,
+          "calls": 15,
+          "seconds": 122.20400000000001,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 488,
+          "output": 32,
+          "total": 520,
+          "cached_input": 128,
+          "calls": 1,
+          "seconds": 0.813,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-stale",
+      "family": "wlm",
+      "mode": "mixed",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 0.8,
+        "6": 0.9090909090909091,
+        "9": 1.0,
+        "12": 0.9166666666666666,
+        "15": 0.9230769230769231
+      },
+      "memory_f1": 0.9097668997668997,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7495,
+          "output": 635,
+          "total": 8130,
+          "cached_input": 1503,
+          "calls": 15,
+          "seconds": 119.92,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1253,
+          "output": 101,
+          "total": 1354,
+          "cached_input": 576,
+          "calls": 2,
+          "seconds": 1.8130000000000002,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_value": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-tied",
+      "family": "wlm",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.9565217391304348,
+        "15": 0.96
+      },
+      "memory_f1": 0.9833043478260869,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7586,
+          "output": 614,
+          "total": 8200,
+          "cached_input": 1402,
+          "calls": 15,
+          "seconds": 113.266,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1145,
+          "output": 109,
+          "total": 1254,
+          "cached_input": 640,
+          "calls": 2,
+          "seconds": 1.8439999999999999,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_value": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-causal",
+      "family": "nano",
+      "mode": "small",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 1.0,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 9407,
+          "output": 749,
+          "total": 10156,
+          "cached_input": 5534,
+          "calls": 17,
+          "seconds": 226.62600000000006,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-override",
+      "family": "nano",
+      "mode": "small",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.9565217391304348,
+        "15": 0.96
+      },
+      "memory_f1": 0.9833043478260869,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 9223,
+          "output": 648,
+          "total": 9871,
+          "cached_input": 5051,
+          "calls": 17,
+          "seconds": 219.36000000000004,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-resume",
+      "family": "nano",
+      "mode": "small",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": false,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 0.6666666666666666,
+        "6": 0.8333333333333334,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 0.9,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 9274,
+          "output": 696,
+          "total": 9970,
+          "cached_input": 7500,
+          "calls": 16,
+          "seconds": 217.73700000000002,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "nano-stale",
+      "family": "nano",
+      "mode": "small",
+      "success": true,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 1.0,
+        "15": 1.0
+      },
+      "memory_f1": 1.0,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 9428,
+          "output": 749,
+          "total": 10177,
+          "cached_input": 5932,
+          "calls": 17,
+          "seconds": 219.24899999999997,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-gdc",
+      "family": "pyg",
+      "mode": "small",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.8333333333333334,
+        "9": 0.8888888888888888,
+        "12": 0.8181818181818182,
+        "15": 0.8333333333333334
+      },
+      "memory_f1": 0.8747474747474747,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7776,
+          "output": 683,
+          "total": 8459,
+          "cached_input": 3190,
+          "calls": 18,
+          "seconds": 219.968,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 4,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-norm",
+      "family": "pyg",
+      "mode": "small",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": false,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 0.9411764705882353,
+        "12": 0.8571428571428571,
+        "15": 0.8695652173913043
+      },
+      "memory_f1": 0.9335769090244794,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.7142857142857143,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7860,
+          "output": 693,
+          "total": 8553,
+          "cached_input": 3552,
+          "calls": 18,
+          "seconds": 224.095,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 5,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-override",
+      "family": "pyg",
+      "mode": "small",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": false,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.9090909090909091,
+        "9": 0.875,
+        "12": 0.8571428571428571,
+        "15": 0.8695652173913043
+      },
+      "memory_f1": 0.9021597967250141,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.5,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7743,
+          "output": 731,
+          "total": 8474,
+          "cached_input": 3186,
+          "calls": 18,
+          "seconds": 222.782,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 4,
+        "missing_value": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "pyg-stale",
+      "family": "pyg",
+      "mode": "small",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": false,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.7272727272727273,
+        "9": 0.8235294117647058,
+        "12": 0.8181818181818182,
+        "15": 0.8333333333333334
+      },
+      "memory_f1": 0.8404634581105169,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.875,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7631,
+          "output": 739,
+          "total": 8370,
+          "cached_input": 2856,
+          "calls": 18,
+          "seconds": 227.40500000000003,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 2,
+        "missing_value": 2,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-adamw",
+      "family": "wlm",
+      "mode": "small",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": false,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": false,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 0.8,
+        "6": 0.9090909090909091,
+        "9": 0.8235294117647058,
+        "12": 0.782608695652174,
+        "15": 0.8
+      },
+      "memory_f1": 0.8230458033015579,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7985,
+          "output": 636,
+          "total": 8621,
+          "cached_input": 5880,
+          "calls": 16,
+          "seconds": 208.82800000000003,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_value": 2
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-override",
+      "family": "wlm",
+      "mode": "small",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.8333333333333334,
+        "15": 0.8461538461538461
+      },
+      "memory_f1": 0.9358974358974359,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 16,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8068,
+          "output": 728,
+          "total": 8796,
+          "cached_input": 4588,
+          "calls": 16,
+          "seconds": 214.78300000000002,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-stale",
+      "family": "wlm",
+      "mode": "small",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": false,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.8333333333333334,
+        "15": 0.8461538461538461
+      },
+      "memory_f1": 0.9358974358974359,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8889,
+          "output": 765,
+          "total": 9654,
+          "cached_input": 5388,
+          "calls": 17,
+          "seconds": 216.78099999999998,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "wlm-tied",
+      "family": "wlm",
+      "mode": "small",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": true,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 1.0,
+        "9": 1.0,
+        "12": 0.9166666666666666,
+        "15": 0.9230769230769231
+      },
+      "memory_f1": 0.9679487179487178,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8863,
+          "output": 737,
+          "total": 9600,
+          "cached_input": 2276,
+          "calls": 17,
+          "seconds": 224.18800000000002,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    }
+  ]
+}

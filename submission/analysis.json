@@ -1,0 +1,26 @@
+{
+  "credits": "组员姓名与实际分工待填写。交付模块包括用例与评分、Agent 与记忆机制、实验分析与展示。",
+  "models": "deepseek-v4.1-flash-1017",
+  "result_notes": "混合组与全大组共同通过 3 例。事实通过比例分别为 85.9% 和 91.0%。消融组通过 4 例，单次运行的总通过数同时受取证和语义判断影响。",
+  "conclusion": "在这批用例上，混合组通过 3/12，全小和全大分别通过 2/12 与 7/12。混合组的云端等价费用较全大低 86.5%。自动失效组记录 0 处过期引用，消融组记录 3 处。这个消融说明修订传播可以纠正恢复用例中的旧值。对整体成功率的影响需要重复运行验证。",
+  "failures": [
+    {
+      "title": "恢复用例的模块图保留旧层数",
+      "path": "runs/formal/ablation/nano-resume/trace.json",
+      "step": 3,
+      "observed": "Agent 先把 CLI 指定的 2 层当成有效配置。",
+      "evidence": "启动命令含恢复参数，任务提供的 checkpoint 元数据为 4 层。第 7 步的配置探针给出相同结果。",
+      "propagation": "第 7 步修订为 4 层。消融组的图仍引用 config@1，混合组的图改用 config@2。",
+      "score": "消融组最终事实表配置正确，但文档中的过期引用使整例失败。"
+    },
+    {
+      "title": "Transformer 方法映射误判权重共享",
+      "path": "runs/formal/mixed/wlm-override/trace.json",
+      "step": 12,
+      "observed": "模型把掩码和权重共享都判为已启用。",
+      "evidence": "目标命令选择 Transformer。其输入嵌入和输出层分别定义。权重绑定赋值属于 RNNModel 分支。",
+      "propagation": "回答携带了可定位引用，结构校验接受。语义错误进入论文映射，且该步未触发复核。",
+      "score": "预期为掩码启用、权重共享未启用。论文映射必过项失败。"
+    }
+  ]
+}

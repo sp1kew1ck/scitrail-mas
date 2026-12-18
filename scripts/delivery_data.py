@@ -56,6 +56,15 @@ def main():
             **{k: data["family_passes"][k] for k in ("nano", "wlm", "pyg")},
         })
     json_write(OUT / "metrics.json", metrics)
+    paired = {
+        r["case"]: {} for r in summary["cases"]
+    }
+    for row in summary["cases"]:
+        paired[row["case"]][row["mode"]] = {
+            "success": row["success"], "memory_f1": row["memory_f1"],
+            "stale_ref_count": sum(len(v) for v in row["stale"].values()),
+        }
+    json_write(OUT / "paired-cases.json", paired)
     with (OUT / "metrics.csv").open("w", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, metrics[0].keys())
         writer.writeheader()

@@ -165,7 +165,7 @@ if (config) {
     layoutValidatorPath:path.join(config,"container_tools/inspect_presentation_layout_geometry.py"),
     layoutArgs:["--expected-slide-size-emu","12192000,6858000"],
     explicitTotalSlideCount:8,fontPolicy:{basis:"design",families:[font]},
-    verifyArtifactToolImport:true,receiptPath:path.join(staging,"validation.json"),
+    verifyArtifactToolImport:true,receiptPath:path.join(staging,"validation-"+Date.now()+".json"),
   });
 } else {
   await fs.copyFile(candidate,path.join(dist,"Scitrail-MAS.pptx"));

@@ -1,0 +1,4644 @@
+{
+  "schema": "scitrail-2",
+  "case": {
+    "id": "nano-override",
+    "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+    "category": "override",
+    "focus": "batch_size",
+    "argv": [
+      "train.py",
+      "config/train_shakespeare_char.py",
+      "--batch_size=4"
+    ],
+    "note": "",
+    "paper": "Attention Is All You Need §3.2.3 (https://arxiv.org/abs/1706.03762); Language Models are Unsupervised Multitask Learners §2.3 (https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)"
+  },
+  "mode": "small",
+  "steps": [
+    {
+      "step": 1,
+      "role": "explorer",
+      "key": "entry",
+      "visible": [
+        "train.py:75-81",
+        "configurator.py:1-5"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 21,
+            "prompt_tokens": 404,
+            "total_tokens": 425,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 9.672,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":\"train.py\",\"e\":[\"train.py:75-81\"],\"find\":[]}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "entry@1",
+          "step": 1
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          }
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "role": "explorer",
+      "key": "defaults",
+      "visible": [
+        "train.py:4-10",
+        "train.py:50-56",
+        "config/train_shakespeare_char.py:20-26",
+        "train.py:47-53",
+        "config/train_shakespeare_char.py:16-22"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 21,
+            "prompt_tokens": 670,
+            "total_tokens": 691,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 13.094,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":12,\"e\":[\"train.py:47-53\"],\"find\":[]}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "defaults@1",
+          "step": 2
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "role": "verifier",
+      "key": "config",
+      "visible": [
+        "train.py:4-10",
+        "train.py:147-153",
+        "configurator.py:18-24",
+        "train.py:50-56",
+        "config/train_shakespeare_char.py:20-26"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 38,
+            "prompt_tokens": 709,
+            "total_tokens": 747,
+            "prompt_tokens_details": {
+              "cached_tokens": 99
+            }
+          },
+          "seconds": 17.875,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": 4,\n  \"e\": [\n    \"train.py:4-10\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "config@1",
+          "step": 3
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "step": 4,
+      "role": "explorer",
+      "key": "data",
+      "visible": [
+        "train.py:118-124",
+        "train.py:113-119"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 24,
+            "prompt_tokens": 580,
+            "total_tokens": 604,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 14.844,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":\"np.memmap\",\"e\":[\"train.py:118-124\"],\"find\":[]}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "data@1",
+          "step": 4
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "step": 5,
+      "role": "explorer",
+      "key": "preprocess",
+      "visible": [
+        "data/shakespeare_char/prepare.py:30-36",
+        "data/shakespeare_char/prepare.py:41-47"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 15,
+            "prompt_tokens": 462,
+            "total_tokens": 477,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 11.968,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":\"encode\",\"e\":[\"data@1\"],\"find\":[]}"
+        },
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 25,
+            "prompt_tokens": 437,
+            "total_tokens": 462,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 11.938,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":\"encode\",\"e\":[\"data/shakespeare_char/prepare.py:30-36\"],\"find\":[]}"
+        }
+      ],
+      "signals": [
+        "missing_evidence"
+      ],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "preprocess@1",
+          "step": 5
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          }
+        ]
+      }
+    },
+    {
+      "step": 6,
+      "role": "explorer",
+      "key": "batch",
+      "visible": [
+        "train.py:114-120",
+        "train.py:122-128"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 42,
+            "prompt_tokens": 630,
+            "total_tokens": 672,
+            "prompt_tokens_details": {
+              "cached_tokens": 626
+            }
+          },
+          "seconds": 13.562,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"batch,time\",\n  \"e\": [\n    \"train.py:122-128\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "batch@1",
+          "step": 6
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "batch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "confirm",
+            "ref": "batch@1",
+            "step": 6
+          }
+        ]
+      }
+    },
+    {
+      "step": 7,
+      "role": "explorer",
+      "key": "model",
+      "visible": [
+        "probe:1-1",
+        "train.py:154-160",
+        "model.py:230-236",
+        "train.py:155-161"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 35,
+            "prompt_tokens": 686,
+            "total_tokens": 721,
+            "prompt_tokens_details": {
+              "cached_tokens": 682
+            }
+          },
+          "seconds": 11.844,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":\"GPT\",\"e\":[\"train.py:154-160\"],\"config\":{\"v\":4,\"e\":[\"probe:1-1\"]}}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "model@1",
+          "step": 7
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "batch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          "model": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "confirm",
+            "ref": "batch@1",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          }
+        ]
+      }
+    },
+    {
+      "step": 8,
+      "role": "explorer",
+      "key": "forward",
+      "visible": [
+        "model.py:43-49",
+        "model.py:66-72"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 53,
+            "prompt_tokens": 568,
+            "total_tokens": 621,
+            "prompt_tokens_details": {
+              "cached_tokens": 564
+            }
+          },
+          "seconds": 13.281,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"causal_attention\",\n  \"e\": [\n    \"model.py:43-49\",\n    \"model.py:66-72\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "forward@1",
+          "step": 8
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "batch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          "model": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "forward": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "confirm",
+            "ref": "batch@1",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "confirm",
+            "ref": "forward@1",
+            "step": 8
+          }
+        ]
+      }
+    },
+    {
+      "step": 9,
+      "role": "verifier",
+      "key": "loss",
+      "visible": [
+        "model.py:185-191",
+        "model.py:182-188"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 42,
+            "prompt_tokens": 499,
+            "total_tokens": 541,
+            "prompt_tokens_details": {
+              "cached_tokens": 495
+            }
+          },
+          "seconds": 13.359,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"cross_entropy\",\n  \"e\": [\n    \"model.py:185-191\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "loss@1",
+          "step": 9
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "batch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          "model": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "forward": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          "loss": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "confirm",
+            "ref": "batch@1",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "confirm",
+            "ref": "forward@1",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          }
+        ]
+      }
+    },
+    {
+      "step": 10,
+      "role": "explorer",
+      "key": "loop",
+      "visible": [
+        "model.py:282-288",
+        "model.py:261-267",
+        "train.py:197-203"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 42,
+            "prompt_tokens": 588,
+            "total_tokens": 630,
+            "prompt_tokens_details": {
+              "cached_tokens": 584
+            }
+          },
+          "seconds": 13.704,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"AdamW\",\n  \"e\": [\n    \"model.py:282-288\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "loop@1",
+          "step": 10
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "batch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          "model": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "forward": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          "loss": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          "loop": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "confirm",
+            "ref": "batch@1",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "confirm",
+            "ref": "forward@1",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "confirm",
+            "ref": "loop@1",
+            "step": 10
+          }
+        ]
+      }
+    },
+    {
+      "step": 11,
+      "role": "explorer",
+      "key": "output",
+      "visible": [
+        "train.py:284-290",
+        "train.py:33-39",
+        "config/train_shakespeare_char.py:2-8"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 61,
+            "prompt_tokens": 548,
+            "total_tokens": 609,
+            "prompt_tokens_details": {
+              "cached_tokens": 544
+            }
+          },
+          "seconds": 17.484,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"out-shakespeare-char/ckpt.pt\",\n  \"e\": [\n    \"config/train_shakespeare_char.py:2-8\",\n    \"train.py:284-290\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "output@1",
+          "step": 11
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "output",
+            "value": "out-shakespeare-char/ckpt.pt",
+            "evidence": [
+              "config/train_shakespeare_char.py:2-8",
+              "train.py:284-290"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": [
+              "loop@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "batch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          "model": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "forward": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          "loss": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          "loop": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          },
+          "output": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "output",
+            "value": "out-shakespeare-char/ckpt.pt",
+            "evidence": [
+              "config/train_shakespeare_char.py:2-8",
+              "train.py:284-290"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": [
+              "loop@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "confirm",
+            "ref": "batch@1",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "confirm",
+            "ref": "forward@1",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "confirm",
+            "ref": "loop@1",
+            "step": 10
+          },
+          {
+            "type": "confirm",
+            "ref": "output@1",
+            "step": 11
+          }
+        ]
+      }
+    },
+    {
+      "step": 12,
+      "role": "verifier",
+      "key": "method",
+      "visible": [
+        "paper:1-2",
+        "model.py:136-142",
+        "model.py:62-68"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 55,
+            "prompt_tokens": 661,
+            "total_tokens": 716,
+            "prompt_tokens_details": {
+              "cached_tokens": 657
+            }
+          },
+          "seconds": 13.859,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"active,active\",\n  \"e\": [\n    \"model.py:62-68\",\n    \"model.py:136-142\"\n  ],\n  \"find\": []\n}"
+        },
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 55,
+            "prompt_tokens": 628,
+            "total_tokens": 683,
+            "prompt_tokens_details": {
+              "cached_tokens": 99
+            }
+          },
+          "seconds": 15.125,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"active,active\",\n  \"e\": [\n    \"model.py:62-68\",\n    \"model.py:136-142\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [
+        "missing_paper_or_code",
+        "missing_paper_or_code"
+      ],
+      "status": "missing_paper_or_code",
+      "new_events": [
+        {
+          "type": "unresolved",
+          "key": "method",
+          "state": "proposed",
+          "value": "active,active",
+          "reason": "missing_paper_or_code",
+          "step": 12
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "output",
+            "value": "out-shakespeare-char/ckpt.pt",
+            "evidence": [
+              "config/train_shakespeare_char.py:2-8",
+              "train.py:284-290"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": [
+              "loop@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "batch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          "model": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "forward": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          "loss": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          "loop": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          },
+          "output": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "output",
+            "value": "out-shakespeare-char/ckpt.pt",
+            "evidence": [
+              "config/train_shakespeare_char.py:2-8",
+              "train.py:284-290"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": [
+              "loop@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "confirm",
+            "ref": "batch@1",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "confirm",
+            "ref": "forward@1",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "confirm",
+            "ref": "loop@1",
+            "step": 10
+          },
+          {
+            "type": "confirm",
+            "ref": "output@1",
+            "step": 11
+          },
+          {
+            "type": "unresolved",
+            "key": "method",
+            "state": "proposed",
+            "value": "active,active",
+            "reason": "missing_paper_or_code",
+            "step": 12
+          }
+        ]
+      }
+    },
+    {
+      "step": 13,
+      "role": "verifier",
+      "key": "launch",
+      "visible": [
+        "probe:1-1",
+        "train.py:75-81",
+        "configurator.py:1-5"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 37,
+            "prompt_tokens": 488,
+            "total_tokens": 525,
+            "prompt_tokens_details": {
+              "cached_tokens": 99
+            }
+          },
+          "seconds": 13.719,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"config_probe\",\n  \"e\": [\n    \"probe:1-1\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "launch@1",
+          "step": 13
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "output",
+            "value": "out-shakespeare-char/ckpt.pt",
+            "evidence": [
+              "config/train_shakespeare_char.py:2-8",
+              "train.py:284-290"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": [
+              "loop@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "batch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          "model": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "forward": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          "loss": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          "loop": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          },
+          "output": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "output",
+            "value": "out-shakespeare-char/ckpt.pt",
+            "evidence": [
+              "config/train_shakespeare_char.py:2-8",
+              "train.py:284-290"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": [
+              "loop@1"
+            ]
+          },
+          "launch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "confirm",
+            "ref": "batch@1",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "confirm",
+            "ref": "forward@1",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "confirm",
+            "ref": "loop@1",
+            "step": 10
+          },
+          {
+            "type": "confirm",
+            "ref": "output@1",
+            "step": 11
+          },
+          {
+            "type": "unresolved",
+            "key": "method",
+            "state": "proposed",
+            "value": "active,active",
+            "reason": "missing_paper_or_code",
+            "step": 12
+          },
+          {
+            "type": "confirm",
+            "ref": "launch@1",
+            "step": 13
+          }
+        ]
+      }
+    },
+    {
+      "step": 14,
+      "role": "writer",
+      "key": null,
+      "visible": [],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 39,
+            "prompt_tokens": 336,
+            "total_tokens": 375,
+            "prompt_tokens_details": {
+              "cached_tokens": 99
+            }
+          },
+          "seconds": 8.657,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"note\":\"The batch_size is set to 4 by the config file, overriding the script default of 12.\", \"uses\": [\"config@1\", \"defaults@1\"]}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "output",
+            "value": "out-shakespeare-char/ckpt.pt",
+            "evidence": [
+              "config/train_shakespeare_char.py:2-8",
+              "train.py:284-290"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": [
+              "loop@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "batch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          "model": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "forward": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          "loss": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          "loop": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          },
+          "output": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "output",
+            "value": "out-shakespeare-char/ckpt.pt",
+            "evidence": [
+              "config/train_shakespeare_char.py:2-8",
+              "train.py:284-290"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": [
+              "loop@1"
+            ]
+          },
+          "launch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        },
+        "notes": [
+          {
+            "note": "The batch_size is set to 4 by the config file, overriding the script default of 12.",
+            "uses": [
+              "config@1",
+              "defaults@1"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "confirm",
+            "ref": "batch@1",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "confirm",
+            "ref": "forward@1",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "confirm",
+            "ref": "loop@1",
+            "step": 10
+          },
+          {
+            "type": "confirm",
+            "ref": "output@1",
+            "step": 11
+          },
+          {
+            "type": "unresolved",
+            "key": "method",
+            "state": "proposed",
+            "value": "active,active",
+            "reason": "missing_paper_or_code",
+            "step": 12
+          },
+          {
+            "type": "confirm",
+            "ref": "launch@1",
+            "step": 13
+          }
+        ]
+      }
+    },
+    {
+      "step": 15,
+      "role": "verifier",
+      "key": null,
+      "visible": [],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 43,
+            "prompt_tokens": 329,
+            "total_tokens": 372,
+            "prompt_tokens_details": {
+              "cached_tokens": 99
+            }
+          },
+          "seconds": 5.375,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"note\":\"The CLI argument --batch_size=4 overrides the config default of 4, resulting in a final batch size of 4.\", \"uses\": [\"config@1\", \"defaults@1\"]}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [],
+      "memory": {
+        "history": [
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "output",
+            "value": "out-shakespeare-char/ckpt.pt",
+            "evidence": [
+              "config/train_shakespeare_char.py:2-8",
+              "train.py:284-290"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": [
+              "loop@1"
+            ]
+          },
+          {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "entry",
+            "value": "train.py",
+            "evidence": [
+              "train.py:75-81"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "defaults",
+            "value": 12,
+            "evidence": [
+              "train.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "config",
+            "value": 4,
+            "evidence": [
+              "train.py:4-10"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "data",
+            "value": "np.memmap",
+            "evidence": [
+              "train.py:118-124"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "preprocess",
+            "value": "encode",
+            "evidence": [
+              "data/shakespeare_char/prepare.py:30-36"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "batch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "batch",
+            "value": "batch,time",
+            "evidence": [
+              "train.py:122-128"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 6,
+            "depends": [
+              "preprocess@1"
+            ]
+          },
+          "model": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "model",
+            "value": "GPT",
+            "evidence": [
+              "train.py:154-160"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "forward": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "forward",
+            "value": "causal_attention",
+            "evidence": [
+              "model.py:43-49",
+              "model.py:66-72"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 8,
+            "depends": [
+              "model@1"
+            ]
+          },
+          "loss": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "model.py:185-191"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": [
+              "forward@1"
+            ]
+          },
+          "loop": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "loop",
+            "value": "AdamW",
+            "evidence": [
+              "model.py:282-288"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 10,
+            "depends": [
+              "config@1",
+              "loss@1"
+            ]
+          },
+          "output": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "output",
+            "value": "out-shakespeare-char/ckpt.pt",
+            "evidence": [
+              "config/train_shakespeare_char.py:2-8",
+              "train.py:284-290"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": [
+              "loop@1"
+            ]
+          },
+          "launch": {
+            "scope": "3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-override",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        },
+        "notes": [
+          {
+            "note": "The batch_size is set to 4 by the config file, overriding the script default of 12.",
+            "uses": [
+              "config@1",
+              "defaults@1"
+            ]
+          },
+          {
+            "note": "The CLI argument --batch_size=4 overrides the config default of 4, resulting in a final batch size of 4.",
+            "uses": [
+              "config@1",
+              "defaults@1"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "confirm",
+            "ref": "batch@1",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "confirm",
+            "ref": "forward@1",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "confirm",
+            "ref": "loop@1",
+            "step": 10
+          },
+          {
+            "type": "confirm",
+            "ref": "output@1",
+            "step": 11
+          },
+          {
+            "type": "unresolved",
+            "key": "method",
+            "state": "proposed",
+            "value": "active,active",
+            "reason": "missing_paper_or_code",
+            "step": 12
+          },
+          {
+            "type": "confirm",
+            "ref": "launch@1",
+            "step": 13
+          }
+        ]
+      }
+    }
+  ],
+  "evidence": {
+    "train.py:75-81": {
+      "path": "train.py",
+      "start": 75,
+      "end": 81,
+      "text": "75: # -----------------------------------------------------------------------------\n76: config_keys = [k for k,v in globals().items() if not k.startswith('_') and isinstance(v, (int, float, bool, str))]\n77: exec(open('configurator.py').read()) # overrides from command line or config file\n78: config = {k: globals()[k] for k in config_keys} # will be useful for logging\n79: # -----------------------------------------------------------------------------\n80: \n81: # various inits, derived attributes, I/O setup",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L75-L81"
+    },
+    "configurator.py:1-5": {
+      "path": "configurator.py",
+      "start": 1,
+      "end": 5,
+      "text": "1: \"\"\"\n2: Poor Man's Configurator. Probably a terrible idea. Example usage:\n3: $ python train.py config/override_file.py --batch_size=32\n4: this will first run config/override_file.py, then override batch_size to 32\n5: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/configurator.py#L1-L5"
+    },
+    "train.py:4-10": {
+      "path": "train.py",
+      "start": 4,
+      "end": 10,
+      "text": "4: \n5: To run on a single GPU, example:\n6: $ python train.py --batch_size=32 --compile=False\n7: \n8: To run with DDP on 4 gpus on 1 node, example:\n9: $ torchrun --standalone --nproc_per_node=4 train.py\n10: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L4-L10"
+    },
+    "train.py:50-56": {
+      "path": "train.py",
+      "start": 50,
+      "end": 56,
+      "text": "50: block_size = 1024\n51: # model\n52: n_layer = 12\n53: n_head = 12\n54: n_embd = 768\n55: dropout = 0.0 # for pretraining 0 is good, for finetuning try 0.1+\n56: bias = False # do we use bias inside LayerNorm and Linear layers?",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L50-L56"
+    },
+    "config/train_shakespeare_char.py:20-26": {
+      "path": "config/train_shakespeare_char.py",
+      "start": 20,
+      "end": 26,
+      "text": "20: \n21: # baby GPT model :)\n22: n_layer = 6\n23: n_head = 6\n24: n_embd = 384\n25: dropout = 0.2\n26: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/config/train_shakespeare_char.py#L20-L26"
+    },
+    "train.py:47-53": {
+      "path": "train.py",
+      "start": 47,
+      "end": 53,
+      "text": "47: dataset = 'openwebtext'\n48: gradient_accumulation_steps = 5 * 8 # used to simulate larger batch sizes\n49: batch_size = 12 # if gradient_accumulation_steps > 1, this is the micro-batch size\n50: block_size = 1024\n51: # model\n52: n_layer = 12\n53: n_head = 12",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L47-L53"
+    },
+    "config/train_shakespeare_char.py:16-22": {
+      "path": "config/train_shakespeare_char.py",
+      "start": 16,
+      "end": 22,
+      "text": "16: dataset = 'shakespeare_char'\n17: gradient_accumulation_steps = 1\n18: batch_size = 64\n19: block_size = 256 # context of up to 256 previous characters\n20: \n21: # baby GPT model :)\n22: n_layer = 6",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/config/train_shakespeare_char.py#L16-L22"
+    },
+    "train.py:147-153": {
+      "path": "train.py",
+      "start": 147,
+      "end": 153,
+      "text": "147: model_args = dict(n_layer=n_layer, n_head=n_head, n_embd=n_embd, block_size=block_size,\n148:                   bias=bias, vocab_size=None, dropout=dropout) # start with model_args from command line\n149: if init_from == 'scratch':\n150:     # init a new model from scratch\n151:     print(\"Initializing a new model from scratch\")\n152:     # determine the vocab size we'll use for from-scratch training\n153:     if meta_vocab_size is None:",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L147-L153"
+    },
+    "configurator.py:18-24": {
+      "path": "configurator.py",
+      "start": 18,
+      "end": 24,
+      "text": "18: from ast import literal_eval\n19: \n20: for arg in sys.argv[1:]:\n21:     if '=' not in arg:\n22:         # assume it's the name of a config file\n23:         assert not arg.startswith('--')\n24:         config_file = arg",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/configurator.py#L18-L24"
+    },
+    "train.py:118-124": {
+      "path": "train.py",
+      "start": 118,
+      "end": 124,
+      "text": "118:     # https://stackoverflow.com/questions/45132940/numpy-memmap-memory-usage-want-to-iterate-once/61472122#61472122\n119:     if split == 'train':\n120:         data = np.memmap(os.path.join(data_dir, 'train.bin'), dtype=np.uint16, mode='r')\n121:     else:\n122:         data = np.memmap(os.path.join(data_dir, 'val.bin'), dtype=np.uint16, mode='r')\n123:     ix = torch.randint(len(data) - block_size, (batch_size,))\n124:     x = torch.stack([torch.from_numpy((data[i:i+block_size]).astype(np.int64)) for i in ix])",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L118-L124"
+    },
+    "train.py:113-119": {
+      "path": "train.py",
+      "start": 113,
+      "end": 119,
+      "text": "113: \n114: # poor man's data loader\n115: data_dir = os.path.join('data', dataset)\n116: def get_batch(split):\n117:     # We recreate np.memmap every batch to avoid a memory leak, as per\n118:     # https://stackoverflow.com/questions/45132940/numpy-memmap-memory-usage-want-to-iterate-once/61472122#61472122\n119:     if split == 'train':",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L113-L119"
+    },
+    "data/shakespeare_char/prepare.py:30-36": {
+      "path": "data/shakespeare_char/prepare.py",
+      "start": 30,
+      "end": 36,
+      "text": "30: stoi = { ch:i for i,ch in enumerate(chars) }\n31: itos = { i:ch for i,ch in enumerate(chars) }\n32: def encode(s):\n33:     return [stoi[c] for c in s] # encoder: take a string, output a list of integers\n34: def decode(l):\n35:     return ''.join([itos[i] for i in l]) # decoder: take a list of integers, output a string\n36: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/data/shakespeare_char/prepare.py#L30-L36"
+    },
+    "data/shakespeare_char/prepare.py:41-47": {
+      "path": "data/shakespeare_char/prepare.py",
+      "start": 41,
+      "end": 47,
+      "text": "41: \n42: # encode both to integers\n43: train_ids = encode(train_data)\n44: val_ids = encode(val_data)\n45: print(f\"train has {len(train_ids):,} tokens\")\n46: print(f\"val has {len(val_ids):,} tokens\")\n47: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/data/shakespeare_char/prepare.py#L41-L47"
+    },
+    "train.py:114-120": {
+      "path": "train.py",
+      "start": 114,
+      "end": 120,
+      "text": "114: # poor man's data loader\n115: data_dir = os.path.join('data', dataset)\n116: def get_batch(split):\n117:     # We recreate np.memmap every batch to avoid a memory leak, as per\n118:     # https://stackoverflow.com/questions/45132940/numpy-memmap-memory-usage-want-to-iterate-once/61472122#61472122\n119:     if split == 'train':\n120:         data = np.memmap(os.path.join(data_dir, 'train.bin'), dtype=np.uint16, mode='r')",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L114-L120"
+    },
+    "train.py:122-128": {
+      "path": "train.py",
+      "start": 122,
+      "end": 128,
+      "text": "122:         data = np.memmap(os.path.join(data_dir, 'val.bin'), dtype=np.uint16, mode='r')\n123:     ix = torch.randint(len(data) - block_size, (batch_size,))\n124:     x = torch.stack([torch.from_numpy((data[i:i+block_size]).astype(np.int64)) for i in ix])\n125:     y = torch.stack([torch.from_numpy((data[i+1:i+1+block_size]).astype(np.int64)) for i in ix])\n126:     if device_type == 'cuda':\n127:         # pin arrays x,y, which allows us to move them to GPU asynchronously (non_blocking=True)\n128:         x, y = x.pin_memory().to(device, non_blocking=True), y.pin_memory().to(device, non_blocking=True)",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L122-L128"
+    },
+    "probe:1-1": {
+      "path": "probe",
+      "start": 1,
+      "end": 1,
+      "text": "1: {\"focus\": \"batch_size\", \"value\": 4, \"level\": \"config_probe\", \"method\": \"AST-derived option parsing in a controlled fixture\", \"block_count\": 6}",
+      "url": null
+    },
+    "train.py:154-160": {
+      "path": "train.py",
+      "start": 154,
+      "end": 160,
+      "text": "154:         print(\"defaulting to vocab_size of GPT-2 to 50304 (50257 rounded up for efficiency)\")\n155:     model_args['vocab_size'] = meta_vocab_size if meta_vocab_size is not None else 50304\n156:     gptconf = GPTConfig(**model_args)\n157:     model = GPT(gptconf)\n158: elif init_from == 'resume':\n159:     print(f\"Resuming training from {out_dir}\")\n160:     # resume training from a checkpoint.",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L154-L160"
+    },
+    "model.py:230-236": {
+      "path": "model.py",
+      "start": 230,
+      "end": 236,
+      "text": "230:         # create a from-scratch initialized minGPT model\n231:         config = GPTConfig(**config_args)\n232:         model = GPT(config)\n233:         sd = model.state_dict()\n234:         sd_keys = sd.keys()\n235:         sd_keys = [k for k in sd_keys if not k.endswith('.attn.bias')] # discard this mask / buffer, not a param\n236: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L230-L236"
+    },
+    "train.py:155-161": {
+      "path": "train.py",
+      "start": 155,
+      "end": 161,
+      "text": "155:     model_args['vocab_size'] = meta_vocab_size if meta_vocab_size is not None else 50304\n156:     gptconf = GPTConfig(**model_args)\n157:     model = GPT(gptconf)\n158: elif init_from == 'resume':\n159:     print(f\"Resuming training from {out_dir}\")\n160:     # resume training from a checkpoint.\n161:     ckpt_path = os.path.join(out_dir, 'ckpt.pt')",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L155-L161"
+    },
+    "model.py:43-49": {
+      "path": "model.py",
+      "start": 43,
+      "end": 49,
+      "text": "43:         self.dropout = config.dropout\n44:         # flash attention make GPU go brrrrr but support is only in PyTorch >= 2.0\n45:         self.flash = hasattr(torch.nn.functional, 'scaled_dot_product_attention')\n46:         if not self.flash:\n47:             print(\"WARNING: using slow attention. Flash Attention requires PyTorch >= 2.0\")\n48:             # causal mask to ensure that attention is only applied to the left in the input sequence\n49:             self.register_buffer(\"bias\", torch.tril(torch.ones(config.block_size, config.block_size))",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L43-L49"
+    },
+    "model.py:66-72": {
+      "path": "model.py",
+      "start": 66,
+      "end": 72,
+      "text": "66:             # manual implementation of attention\n67:             att = (q @ k.transpose(-2, -1)) * (1.0 / math.sqrt(k.size(-1)))\n68:             att = att.masked_fill(self.bias[:,:,:T,:T] == 0, float('-inf'))\n69:             att = F.softmax(att, dim=-1)\n70:             att = self.attn_dropout(att)\n71:             y = att @ v # (B, nh, T, T) x (B, nh, T, hs) -> (B, nh, T, hs)\n72:         y = y.transpose(1, 2).contiguous().view(B, T, C) # re-assemble all head outputs side by side",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L66-L72"
+    },
+    "model.py:185-191": {
+      "path": "model.py",
+      "start": 185,
+      "end": 191,
+      "text": "185:             # if we are given some desired targets also calculate the loss\n186:             logits = self.lm_head(x)\n187:             loss = F.cross_entropy(logits.view(-1, logits.size(-1)), targets.view(-1), ignore_index=-1)\n188:         else:\n189:             # inference-time mini-optimization: only forward the lm_head on the very last position\n190:             logits = self.lm_head(x[:, [-1], :]) # note: using list [-1] to preserve the time dim\n191:             loss = None",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L185-L191"
+    },
+    "model.py:182-188": {
+      "path": "model.py",
+      "start": 182,
+      "end": 188,
+      "text": "182:         x = self.transformer.ln_f(x)\n183: \n184:         if targets is not None:\n185:             # if we are given some desired targets also calculate the loss\n186:             logits = self.lm_head(x)\n187:             loss = F.cross_entropy(logits.view(-1, logits.size(-1)), targets.view(-1), ignore_index=-1)\n188:         else:",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L182-L188"
+    },
+    "model.py:282-288": {
+      "path": "model.py",
+      "start": 282,
+      "end": 288,
+      "text": "282:         use_fused = fused_available and device_type == 'cuda'\n283:         extra_args = dict(fused=True) if use_fused else dict()\n284:         optimizer = torch.optim.AdamW(optim_groups, lr=learning_rate, betas=betas, **extra_args)\n285:         print(f\"using fused AdamW: {use_fused}\")\n286: \n287:         return optimizer\n288: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L282-L288"
+    },
+    "model.py:261-267": {
+      "path": "model.py",
+      "start": 261,
+      "end": 267,
+      "text": "261:         return model\n262: \n263:     def configure_optimizers(self, weight_decay, learning_rate, betas, device_type):\n264:         # start with all of the candidate parameters\n265:         param_dict = {pn: p for pn, p in self.named_parameters()}\n266:         # filter out those that do not require grad\n267:         param_dict = {pn: p for pn, p in param_dict.items() if p.requires_grad}",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L261-L267"
+    },
+    "train.py:197-203": {
+      "path": "train.py",
+      "start": 197,
+      "end": 203,
+      "text": "197: \n198: # optimizer\n199: optimizer = model.configure_optimizers(weight_decay, learning_rate, (beta1, beta2), device_type)\n200: if init_from == 'resume':\n201:     optimizer.load_state_dict(checkpoint['optimizer'])\n202: checkpoint = None # free up memory\n203: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L197-L203"
+    },
+    "train.py:284-290": {
+      "path": "train.py",
+      "start": 284,
+      "end": 290,
+      "text": "284:                 }\n285:                 print(f\"saving checkpoint to {out_dir}\")\n286:                 torch.save(checkpoint, os.path.join(out_dir, 'ckpt.pt'))\n287:     if iter_num == 0 and eval_only:\n288:         break\n289: \n290:     # forward backward update, with optional gradient accumulation to simulate larger batch size",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L284-L290"
+    },
+    "train.py:33-39": {
+      "path": "train.py",
+      "start": 33,
+      "end": 39,
+      "text": "33: # default config values designed to train a gpt2 (124M) on OpenWebText\n34: # I/O\n35: out_dir = 'out'\n36: eval_interval = 2000\n37: log_interval = 1\n38: eval_iters = 200\n39: eval_only = False # if True, script exits right after the first eval",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L33-L39"
+    },
+    "config/train_shakespeare_char.py:2-8": {
+      "path": "config/train_shakespeare_char.py",
+      "start": 2,
+      "end": 8,
+      "text": "2: # good for debugging and playing on macbooks and such\n3: \n4: out_dir = 'out-shakespeare-char'\n5: eval_interval = 250 # keep frequent because we'll overfit\n6: eval_iters = 200\n7: log_interval = 10 # don't print too too often\n8: ",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/config/train_shakespeare_char.py#L2-L8"
+    },
+    "paper:1-2": {
+      "path": "paper",
+      "start": 1,
+      "end": 2,
+      "text": "1: 1. Decoder self-attention masks future positions.\n2: 2. The input embedding matrix is also used for the final vocabulary projection.",
+      "url": null
+    },
+    "model.py:136-142": {
+      "path": "model.py",
+      "start": 136,
+      "end": 142,
+      "text": "136:         # This behavior is deprecated and will be an error in future versions\"\n137:         # not 100% sure what this is, so far seems to be harmless. TODO investigate\n138:         self.transformer.wte.weight = self.lm_head.weight # https://paperswithcode.com/method/weight-tying\n139: \n140:         # init all weights\n141:         self.apply(self._init_weights)\n142:         # apply special scaled init to the residual projections, per GPT-2 paper",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L136-L142"
+    },
+    "model.py:62-68": {
+      "path": "model.py",
+      "start": 62,
+      "end": 68,
+      "text": "62:         if self.flash:\n63:             # efficient attention using Flash Attention CUDA kernels\n64:             y = torch.nn.functional.scaled_dot_product_attention(q, k, v, attn_mask=None, dropout_p=self.dropout if self.training else 0, is_causal=True)\n65:         else:\n66:             # manual implementation of attention\n67:             att = (q @ k.transpose(-2, -1)) * (1.0 / math.sqrt(k.size(-1)))\n68:             att = att.masked_fill(self.bias[:,:,:T,:T] == 0, float('-inf'))",
+      "url": "https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L62-L68"
+    }
+  },
+  "snapshot_steps": [
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "switches": [],
+  "selected_flash": "deepseek-v4.1-flash-1017",
+  "completed": true,
+  "digest": "83a662340a5d92b84ae98010cea02813c2cf2ab6dd3451f1d5ae70f0a4b584d0"
+}

@@ -1,0 +1,191 @@
+{
+  "split": "dev",
+  "modes": {
+    "mixed": {
+      "finished": 2,
+      "planned": 2,
+      "passed": 0,
+      "success_rate": 0.0,
+      "memory_f1": 0.8073417034798109,
+      "all_fact_recall": 0.7692307692307693,
+      "graph_f1": 0.8571428571428571,
+      "stale_refs": 0,
+      "strong_call_ratio": 0.14285714285714285,
+      "calls": 35,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 15900,
+          "output": 1240,
+          "total": 17140,
+          "cached_input": 2210,
+          "calls": 30,
+          "seconds": 123.499,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 2668,
+          "output": 203,
+          "total": 2871,
+          "cached_input": 448,
+          "calls": 5,
+          "seconds": 4.846,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "equivalent_cny": null,
+      "family_passes": {
+        "nano": 0,
+        "wlm": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "case": "dev-nano",
+      "family": "nano",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": false,
+        "preprocess": false,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.5454545454545454,
+        "9": 0.7058823529411765,
+        "12": 0.782608695652174,
+        "15": 0.8
+      },
+      "memory_f1": 0.7667891188095792,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.8571428571428571,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8686,
+          "output": 620,
+          "total": 9306,
+          "cached_input": 1006,
+          "calls": 15,
+          "seconds": 62.077999999999996,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1316,
+          "output": 89,
+          "total": 1405,
+          "cached_input": 192,
+          "calls": 2,
+          "seconds": 2.1260000000000003,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_value": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "dev-wlm",
+      "family": "wlm",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": false,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.8333333333333334,
+        "9": 0.8235294117647058,
+        "12": 0.782608695652174,
+        "15": 0.8
+      },
+      "memory_f1": 0.8478942881500426,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 0.8571428571428571,
+      "launch_ok": true,
+      "edges_ok": false,
+      "calls": 18,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7214,
+          "output": 620,
+          "total": 7834,
+          "cached_input": 1204,
+          "calls": 15,
+          "seconds": 61.42100000000001,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1352,
+          "output": 114,
+          "total": 1466,
+          "cached_input": 256,
+          "calls": 3,
+          "seconds": 2.7199999999999998,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 3,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    }
+  ]
+}

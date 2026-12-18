@@ -1,0 +1,15 @@
+flowchart LR
+  entry["entry: train.py [entry@1]"]
+  data["data: get_batch [data@1]"]
+  batch["batch: time,batch [batch@1]"]
+  model["model: GPT [model@1]"]
+  forward["forward: causal_attention [forward@1]"]
+  loss["loss: cross_entropy [loss@1]"]
+  loop["loop: AdamW [loop@1]"]
+  output["output: out-shakespeare-char/ckpt.pt [output@1]"]
+  entry --> data
+  batch --> model
+  model --> forward
+  forward --> loss
+  loss --> loop
+  loop --> output

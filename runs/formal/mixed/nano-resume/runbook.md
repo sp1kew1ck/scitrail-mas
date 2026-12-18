@@ -1,0 +1,15 @@
+# nano-resume · 运行指南
+
+运行范围：3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-resume
+
+## 目标命令
+
+    python train.py config/train_shakespeare_char.py --n_layer=2 --init_from=resume
+
+探针验证级别：config_probe。配置探针基于固定源码的 AST 和本地夹具。
+
+- entry = train.py [entry@1] · https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L75-L81
+- config = 4 [config@2] · probe:1-1
+- loop = AdamW [loop@1] · https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L282-L288
+- output = out-shakespeare-char/ckpt.pt [output@1] · https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/config/train_shakespeare_char.py#L2-L8, https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L284-L290
+- launch = config_probe [launch@1] · probe:1-1

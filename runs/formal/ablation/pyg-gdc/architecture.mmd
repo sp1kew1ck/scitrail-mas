@@ -1,0 +1,17 @@
+flowchart LR
+  entry["entry: examples/gcn.py [entry@1]"]
+  config["config: True [config@1]"]
+  data["data: Planetoid [data@1]"]
+  preprocess["preprocess: GDC [preprocess@1]"]
+  batch["batch: nodes,features [batch@1]"]
+  model["model: GCN [model@1]"]
+  forward["forward: message_passing [forward@1]"]
+  loss["loss: cross_entropy [loss@1]"]
+  output["output: stdout [output@1]"]
+  entry --> config
+  config --> data
+  data --> preprocess
+  preprocess --> batch
+  batch --> model
+  model --> forward
+  forward --> loss

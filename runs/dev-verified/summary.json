@@ -1,0 +1,177 @@
+{
+  "split": "dev",
+  "modes": {
+    "mixed": {
+      "finished": 2,
+      "planned": 2,
+      "passed": 0,
+      "success_rate": 0.0,
+      "memory_f1": 0.8525641025641026,
+      "all_fact_recall": 0.8461538461538461,
+      "graph_f1": 1.0,
+      "stale_refs": 0,
+      "strong_call_ratio": 0.0625,
+      "calls": 32,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 15864,
+          "output": 1237,
+          "total": 17101,
+          "cached_input": 2606,
+          "calls": 30,
+          "seconds": 295.188,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1015,
+          "output": 74,
+          "total": 1089,
+          "cached_input": 192,
+          "calls": 2,
+          "seconds": 1.593,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "equivalent_cny": null,
+      "family_passes": {
+        "nano": 0,
+        "wlm": 0
+      }
+    }
+  },
+  "cases": [
+    {
+      "case": "dev-nano",
+      "family": "nano",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": false,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": true,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.6666666666666666,
+        "9": 0.7777777777777778,
+        "12": 0.8333333333333334,
+        "15": 0.8461538461538461
+      },
+      "memory_f1": 0.8247863247863247,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 17,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 8449,
+          "output": 608,
+          "total": 9057,
+          "cached_input": 1103,
+          "calls": 15,
+          "seconds": 148.219,
+          "transport_retries": 0,
+          "usage_missing": 0
+        },
+        "deepseek-v4.1-flash-1017": {
+          "input": 1015,
+          "output": 74,
+          "total": 1089,
+          "cached_input": 192,
+          "calls": 2,
+          "seconds": 1.593,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {
+        "missing_evidence": 1,
+        "missing_paper_or_code": 1
+      },
+      "switches": []
+    },
+    {
+      "case": "dev-wlm",
+      "family": "wlm",
+      "mode": "mixed",
+      "success": false,
+      "facts": {
+        "entry": true,
+        "data": true,
+        "preprocess": true,
+        "batch": false,
+        "model": true,
+        "forward": true,
+        "loss": true,
+        "loop": true,
+        "output": true,
+        "method": false,
+        "defaults": true,
+        "config": true,
+        "launch": true
+      },
+      "critical": [
+        "entry",
+        "config",
+        "data",
+        "model",
+        "forward",
+        "loss",
+        "method",
+        "launch"
+      ],
+      "snapshots": {
+        "3": 1.0,
+        "6": 0.8333333333333334,
+        "9": 0.8888888888888888,
+        "12": 0.8333333333333334,
+        "15": 0.8461538461538461
+      },
+      "memory_f1": 0.8803418803418804,
+      "stale": {},
+      "malformed": {},
+      "graph_f1": 1.0,
+      "launch_ok": true,
+      "edges_ok": true,
+      "calls": 15,
+      "tokens": {
+        "qwen3.8-27b": {
+          "input": 7415,
+          "output": 629,
+          "total": 8044,
+          "cached_input": 1503,
+          "calls": 15,
+          "seconds": 146.96900000000002,
+          "transport_retries": 0,
+          "usage_missing": 0
+        }
+      },
+      "signals": {},
+      "switches": []
+    }
+  ]
+}

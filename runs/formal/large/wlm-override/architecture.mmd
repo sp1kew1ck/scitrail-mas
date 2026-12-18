@@ -1,0 +1,17 @@
+flowchart LR
+  entry["entry: main.py [entry@1]"]
+  config["config: Transformer [config@1]"]
+  data["data: Corpus [data@1]"]
+  batch["batch: batch,time [batch@1]"]
+  model["model: TransformerModel [model@1]"]
+  forward["forward: causal_attention [forward@1]"]
+  loss["loss: NLLLoss [loss@1]"]
+  loop["loop: AdamW [loop@1]"]
+  output["output: model-transformer.pt [output@1]"]
+  entry --> config
+  config --> data
+  batch --> model
+  model --> forward
+  forward --> loss
+  loss --> loop
+  loop --> output

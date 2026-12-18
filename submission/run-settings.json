@@ -1,0 +1,16 @@
+{
+  "benchmark_revision": "scitrail-2",
+  "evaluation": "four modes, twelve matching cases, one trajectory per mode and case",
+  "temperature": 0,
+  "max_output_tokens": 500,
+  "enable_thinking": false,
+  "max_extra_reviews_per_case": 3,
+  "case_workers": 4,
+  "large_model_priority": ["deepseek-v4.1-flash-1017", "deepseek-v4.1-flash-1214"],
+  "local_model": "qwen3.8-27b",
+  "per_cloud_model_allowance_tokens": 1000000,
+  "allowance_basis": "user-confirmed workspace-specific free allocations",
+  "regional_tariff": "China (Beijing), standardized peak public list price",
+  "cost_policy": "full public input tariff for both cached and uncached input, actual payable amount subject to provider billing",
+  "protocol_notes": "After preflight, all four groups ran from step one under scitrail-2. Qualified aliases for identical source symbols were accepted during final rescore for all groups. Source snapshots used LF-normalized digests."
+}

@@ -1,0 +1,18 @@
+# nano-causal · 关键实现与论文映射
+
+运行范围：3adf61e154c3fe3fca428ad6bc3818b27a3b8291:nano-causal
+
+- batch = batch,time [batch@1] · https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L122-L128
+- model = GPT [model@1] · https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/train.py#L154-L160
+- forward = causal_attention [forward@1] · https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L43-L49, https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L66-L72
+- loss = cross_entropy [loss@1] · https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L185-L191
+- method = active,active [method@1] · paper:1-2, https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L136-L142, https://github.com/karpathy/nanoGPT/blob/3adf61e154c3fe3fca428ad6bc3818b27a3b8291/model.py#L62-L68
+
+## 核心解释
+
+- The n_layer parameter is set to 5 by the config file, overriding the default value of 12. [config@1, defaults@1]
+- The CLI argument --n_layer=5 overrides the config default of 5, resulting in an effective value of 5. [config@1, defaults@1]
+
+## 论文来源
+
+Attention Is All You Need §3.2.3 (https://arxiv.org/abs/1706.03762); Language Models are Unsupervised Multitask Learners §2.3 (https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf)

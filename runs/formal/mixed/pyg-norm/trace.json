@@ -1,0 +1,3980 @@
+{
+  "schema": "scitrail-2",
+  "case": {
+    "id": "pyg-norm",
+    "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+    "category": "method",
+    "focus": "hidden_channels",
+    "argv": [
+      "examples/gcn.py",
+      "--hidden_channels",
+      "8"
+    ],
+    "note": "",
+    "paper": "Semi-Supervised Classification with Graph Convolutional Networks §2 (https://arxiv.org/abs/1609.02907)"
+  },
+  "mode": "mixed",
+  "steps": [
+    {
+      "step": 1,
+      "role": "explorer",
+      "key": "entry",
+      "visible": [
+        "examples/gcn.py:12-18"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 25,
+            "prompt_tokens": 317,
+            "total_tokens": 342,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 5.875,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":\"examples/gcn.py\",\"e\":[\"examples/gcn.py:12-18\"],\"find\":[]}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "entry@1",
+          "step": 1
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          }
+        ]
+      }
+    },
+    {
+      "step": 2,
+      "role": "explorer",
+      "key": "defaults",
+      "visible": [
+        "examples/gcn.py:14-20",
+        "examples/gcn.py:13-19",
+        "examples/gcn.py:17-23"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 23,
+            "prompt_tokens": 593,
+            "total_tokens": 616,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 7.703,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":16,\"e\":[\"examples/gcn.py:14-20\"],\"find\":[]}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "defaults@1",
+          "step": 2
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          }
+        ]
+      }
+    },
+    {
+      "step": 3,
+      "role": "verifier",
+      "key": "config",
+      "visible": [
+        "examples/gcn.py:14-20",
+        "examples/gcn.py:35-41",
+        "examples/gcn.py:24-30"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 34,
+            "prompt_tokens": 517,
+            "total_tokens": 551,
+            "prompt_tokens_details": {
+              "cached_tokens": 99
+            }
+          },
+          "seconds": 8.422,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": 8,\n  \"e\": [\n    \"entry@1\"\n  ],\n  \"find\": []\n}"
+        },
+        {
+          "model": "deepseek-v4.1-flash-1017",
+          "served_model": "deepseek-v4.1-flash-1017",
+          "usage": {
+            "prompt_tokens": 473,
+            "completion_tokens": 35,
+            "total_tokens": 508,
+            "prompt_tokens_details": {
+              "cached_tokens": 128,
+              "image_tokens": 0,
+              "text_tokens": 473
+            },
+            "prompt_cache_hit_tokens": 128,
+            "prompt_cache_miss_tokens": 345
+          },
+          "seconds": 0.828,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\": 8, \"e\": [\"examples/gcn.py:14-20\"], \"find\": [\"examples/gcn.py hidden_channels argparse default override\"]}"
+        }
+      ],
+      "signals": [
+        "missing_evidence"
+      ],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "config@1",
+          "step": 3
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          }
+        ]
+      }
+    },
+    {
+      "step": 4,
+      "role": "explorer",
+      "key": "data",
+      "visible": [
+        "examples/gcn.py:32-38",
+        "examples/gcn.py:33-39"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 16,
+            "prompt_tokens": 414,
+            "total_tokens": 430,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 4.578,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":\"Planetoid\",\"e\":[\"entry@1\"],\"find\":[]}"
+        },
+        {
+          "model": "deepseek-v4.1-flash-1017",
+          "served_model": "deepseek-v4.1-flash-1017",
+          "usage": {
+            "prompt_tokens": 389,
+            "completion_tokens": 34,
+            "total_tokens": 423,
+            "prompt_tokens_details": {
+              "cached_tokens": 128,
+              "image_tokens": 0,
+              "text_tokens": 389
+            },
+            "prompt_cache_hit_tokens": 128,
+            "prompt_cache_miss_tokens": 261
+          },
+          "seconds": 1.953,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":\"Planetoid\",\"e\":[\"examples/gcn.py:32-38\",\"examples/gcn.py:33-39\"],\"find\":[]}"
+        }
+      ],
+      "signals": [
+        "missing_evidence"
+      ],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "data@1",
+          "step": 4
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          }
+        ]
+      }
+    },
+    {
+      "step": 5,
+      "role": "explorer",
+      "key": "preprocess",
+      "visible": [
+        "examples/gcn.py:32-38",
+        "examples/gcn.py:36-42",
+        "examples/gcn.py:44-50"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 42,
+            "prompt_tokens": 511,
+            "total_tokens": 553,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 8.938,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"NormalizeFeatures\",\n  \"e\": [\n    \"examples/gcn.py:32-38\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "preprocess@1",
+          "step": 5
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          }
+        ]
+      }
+    },
+    {
+      "step": 6,
+      "role": "explorer",
+      "key": "batch",
+      "visible": [
+        "examples/gcn.py:78-84",
+        "examples/gcn.py:79-85"
+      ],
+      "requested": [
+        "examples/gcn.py data.x shape"
+      ],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 29,
+            "prompt_tokens": 427,
+            "total_tokens": 456,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 5.891,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\": \"nodes,features\", \"e\": [\"entry@1\"], \"find\": [\"examples/gcn.py data.x shape\"]}"
+        },
+        {
+          "model": "deepseek-v4.1-flash-1017",
+          "served_model": "deepseek-v4.1-flash-1017",
+          "usage": {
+            "prompt_tokens": 398,
+            "completion_tokens": 44,
+            "total_tokens": 442,
+            "prompt_tokens_details": {
+              "cached_tokens": 128,
+              "image_tokens": 0,
+              "text_tokens": 398
+            },
+            "prompt_cache_hit_tokens": 128,
+            "prompt_cache_miss_tokens": 270
+          },
+          "seconds": 0.953,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\": null, \"e\": [\"examples/gcn.py:78-84\"], \"find\": [\"examples/gcn.py model forward definition input shape\", \"GCNConv forward x shape nodes features\"]}"
+        }
+      ],
+      "signals": [
+        "missing_evidence",
+        "missing_value"
+      ],
+      "status": "missing_value",
+      "new_events": [
+        {
+          "type": "unresolved",
+          "key": "batch",
+          "state": "proposed",
+          "value": null,
+          "reason": "missing_value",
+          "step": 6
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "unresolved",
+            "key": "batch",
+            "state": "proposed",
+            "value": null,
+            "reason": "missing_value",
+            "step": 6
+          }
+        ]
+      }
+    },
+    {
+      "step": 7,
+      "role": "explorer",
+      "key": "model",
+      "visible": [
+        "probe:1-1",
+        "examples/gcn.py:47-53",
+        "examples/gcn.py:52-58"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 35,
+            "prompt_tokens": 479,
+            "total_tokens": 514,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 7.188,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":\"GCN\",\"e\":[\"examples/gcn.py:47-53\"],\"config\":{\"v\":8,\"e\":[\"probe:1-1\"]}}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "model@1",
+          "step": 7
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "model": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "unresolved",
+            "key": "batch",
+            "state": "proposed",
+            "value": null,
+            "reason": "missing_value",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          }
+        ]
+      }
+    },
+    {
+      "step": 8,
+      "role": "explorer",
+      "key": "forward",
+      "visible": [
+        "examples/gcn.py:57-63",
+        "torch_geometric/nn/conv/gcn_conv.py:28-34"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 17,
+            "prompt_tokens": 477,
+            "total_tokens": 494,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 7.25,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\":\"message_passing\",\"e\":[\"entry@1\"],\"find\":[]}"
+        }
+      ],
+      "signals": [
+        "missing_evidence"
+      ],
+      "status": "missing_evidence",
+      "new_events": [
+        {
+          "type": "unresolved",
+          "key": "forward",
+          "state": "proposed",
+          "value": "message_passing",
+          "reason": "missing_evidence",
+          "step": 8
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "model": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "unresolved",
+            "key": "batch",
+            "state": "proposed",
+            "value": null,
+            "reason": "missing_value",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "unresolved",
+            "key": "forward",
+            "state": "proposed",
+            "value": "message_passing",
+            "reason": "missing_evidence",
+            "step": 8
+          }
+        ]
+      }
+    },
+    {
+      "step": 9,
+      "role": "verifier",
+      "key": "loss",
+      "visible": [
+        "examples/gcn.py:79-85"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 42,
+            "prompt_tokens": 312,
+            "total_tokens": 354,
+            "prompt_tokens_details": {
+              "cached_tokens": 99
+            }
+          },
+          "seconds": 7.718,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"cross_entropy\",\n  \"e\": [\n    \"examples/gcn.py:79-85\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "loss@1",
+          "step": 9
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "model": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "loss": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "unresolved",
+            "key": "batch",
+            "state": "proposed",
+            "value": null,
+            "reason": "missing_value",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "unresolved",
+            "key": "forward",
+            "state": "proposed",
+            "value": "message_passing",
+            "reason": "missing_evidence",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          }
+        ]
+      }
+    },
+    {
+      "step": 10,
+      "role": "explorer",
+      "key": "loop",
+      "visible": [
+        "examples/gcn.py:69-75",
+        "examples/gcn.py:81-87"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 34,
+            "prompt_tokens": 414,
+            "total_tokens": 448,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 6.266,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"Adam\",\n  \"e\": [\n    \"entry@1\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [
+        "missing_evidence"
+      ],
+      "status": "missing_evidence",
+      "new_events": [
+        {
+          "type": "unresolved",
+          "key": "loop",
+          "state": "proposed",
+          "value": "Adam",
+          "reason": "missing_evidence",
+          "step": 10
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "model": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "loss": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "unresolved",
+            "key": "batch",
+            "state": "proposed",
+            "value": null,
+            "reason": "missing_value",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "unresolved",
+            "key": "forward",
+            "state": "proposed",
+            "value": "message_passing",
+            "reason": "missing_evidence",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "unresolved",
+            "key": "loop",
+            "state": "proposed",
+            "value": "Adam",
+            "reason": "missing_evidence",
+            "step": 10
+          }
+        ]
+      }
+    },
+    {
+      "step": 11,
+      "role": "explorer",
+      "key": "output",
+      "visible": [
+        "examples/gcn.py:109-111",
+        "examples/gcn.py:96-102"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 29,
+            "prompt_tokens": 392,
+            "total_tokens": 421,
+            "prompt_tokens_details": {
+              "cached_tokens": 101
+            }
+          },
+          "seconds": 6.859,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"v\": \"stdout\", \"e\": [\"examples/gcn.py:109-111\"], \"find\": []}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "output@1",
+          "step": 11
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "output",
+            "value": "stdout",
+            "evidence": [
+              "examples/gcn.py:109-111"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": []
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "model": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "loss": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          },
+          "output": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "output",
+            "value": "stdout",
+            "evidence": [
+              "examples/gcn.py:109-111"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": []
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "unresolved",
+            "key": "batch",
+            "state": "proposed",
+            "value": null,
+            "reason": "missing_value",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "unresolved",
+            "key": "forward",
+            "state": "proposed",
+            "value": "message_passing",
+            "reason": "missing_evidence",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "unresolved",
+            "key": "loop",
+            "state": "proposed",
+            "value": "Adam",
+            "reason": "missing_evidence",
+            "step": 10
+          },
+          {
+            "type": "confirm",
+            "ref": "output@1",
+            "step": 11
+          }
+        ]
+      }
+    },
+    {
+      "step": 12,
+      "role": "verifier",
+      "key": "method",
+      "visible": [
+        "paper:1-2",
+        "torch_geometric/transforms/gdc.py:23-29",
+        "examples/gcn.py:51-57",
+        "torch_geometric/nn/conv/gcn_conv.py:261-267",
+        "examples/gcn.py:35-41"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 66,
+            "prompt_tokens": 722,
+            "total_tokens": 788,
+            "prompt_tokens_details": {
+              "cached_tokens": 99
+            }
+          },
+          "seconds": 10.844,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"active,active\",\n  \"e\": [\n    \"examples/gcn.py:51-57\",\n    \"torch_geometric/nn/conv/gcn_conv.py:261-267\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [
+        "missing_paper_or_code"
+      ],
+      "status": "missing_paper_or_code",
+      "new_events": [
+        {
+          "type": "unresolved",
+          "key": "method",
+          "state": "proposed",
+          "value": "active,active",
+          "reason": "missing_paper_or_code",
+          "step": 12
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "output",
+            "value": "stdout",
+            "evidence": [
+              "examples/gcn.py:109-111"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": []
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "model": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "loss": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          },
+          "output": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "output",
+            "value": "stdout",
+            "evidence": [
+              "examples/gcn.py:109-111"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": []
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "unresolved",
+            "key": "batch",
+            "state": "proposed",
+            "value": null,
+            "reason": "missing_value",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "unresolved",
+            "key": "forward",
+            "state": "proposed",
+            "value": "message_passing",
+            "reason": "missing_evidence",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "unresolved",
+            "key": "loop",
+            "state": "proposed",
+            "value": "Adam",
+            "reason": "missing_evidence",
+            "step": 10
+          },
+          {
+            "type": "confirm",
+            "ref": "output@1",
+            "step": 11
+          },
+          {
+            "type": "unresolved",
+            "key": "method",
+            "state": "proposed",
+            "value": "active,active",
+            "reason": "missing_paper_or_code",
+            "step": 12
+          }
+        ]
+      }
+    },
+    {
+      "step": 13,
+      "role": "verifier",
+      "key": "launch",
+      "visible": [
+        "probe:1-1",
+        "examples/gcn.py:19-25"
+      ],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 37,
+            "prompt_tokens": 378,
+            "total_tokens": 415,
+            "prompt_tokens_details": {
+              "cached_tokens": 99
+            }
+          },
+          "seconds": 5.984,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"v\": \"config_probe\",\n  \"e\": [\n    \"probe:1-1\"\n  ],\n  \"find\": []\n}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [
+        {
+          "type": "confirm",
+          "ref": "launch@1",
+          "step": 13
+        }
+      ],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "output",
+            "value": "stdout",
+            "evidence": [
+              "examples/gcn.py:109-111"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "model": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "loss": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          },
+          "output": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "output",
+            "value": "stdout",
+            "evidence": [
+              "examples/gcn.py:109-111"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": []
+          },
+          "launch": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        },
+        "notes": [],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "unresolved",
+            "key": "batch",
+            "state": "proposed",
+            "value": null,
+            "reason": "missing_value",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "unresolved",
+            "key": "forward",
+            "state": "proposed",
+            "value": "message_passing",
+            "reason": "missing_evidence",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "unresolved",
+            "key": "loop",
+            "state": "proposed",
+            "value": "Adam",
+            "reason": "missing_evidence",
+            "step": 10
+          },
+          {
+            "type": "confirm",
+            "ref": "output@1",
+            "step": 11
+          },
+          {
+            "type": "unresolved",
+            "key": "method",
+            "state": "proposed",
+            "value": "active,active",
+            "reason": "missing_paper_or_code",
+            "step": 12
+          },
+          {
+            "type": "confirm",
+            "ref": "launch@1",
+            "step": 13
+          }
+        ]
+      }
+    },
+    {
+      "step": 14,
+      "role": "writer",
+      "key": null,
+      "visible": [],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 57,
+            "prompt_tokens": 293,
+            "total_tokens": 350,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 8.406,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\n  \"note\": \"The hidden_channels parameter is set to 8 via the command-line argument, overriding the default value of 16.\",\n  \"uses\": [\n    \"config@1\",\n    \"defaults@1\"\n  ]\n}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "output",
+            "value": "stdout",
+            "evidence": [
+              "examples/gcn.py:109-111"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "model": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "loss": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          },
+          "output": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "output",
+            "value": "stdout",
+            "evidence": [
+              "examples/gcn.py:109-111"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": []
+          },
+          "launch": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        },
+        "notes": [
+          {
+            "note": "The hidden_channels parameter is set to 8 via the command-line argument, overriding the default value of 16.",
+            "uses": [
+              "config@1",
+              "defaults@1"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "unresolved",
+            "key": "batch",
+            "state": "proposed",
+            "value": null,
+            "reason": "missing_value",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "unresolved",
+            "key": "forward",
+            "state": "proposed",
+            "value": "message_passing",
+            "reason": "missing_evidence",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "unresolved",
+            "key": "loop",
+            "state": "proposed",
+            "value": "Adam",
+            "reason": "missing_evidence",
+            "step": 10
+          },
+          {
+            "type": "confirm",
+            "ref": "output@1",
+            "step": 11
+          },
+          {
+            "type": "unresolved",
+            "key": "method",
+            "state": "proposed",
+            "value": "active,active",
+            "reason": "missing_paper_or_code",
+            "step": 12
+          },
+          {
+            "type": "confirm",
+            "ref": "launch@1",
+            "step": 13
+          }
+        ]
+      }
+    },
+    {
+      "step": 15,
+      "role": "verifier",
+      "key": null,
+      "visible": [],
+      "requested": [],
+      "calls": [
+        {
+          "model": "qwen3.8-27b",
+          "served_model": "qwen3.8-27b",
+          "usage": {
+            "completion_tokens": 45,
+            "prompt_tokens": 286,
+            "total_tokens": 331,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            }
+          },
+          "seconds": 6.219,
+          "attempts": [],
+          "finish_reason": "stop",
+          "content": "{\"note\":\"The CLI argument --hidden_channels 8 overrides the script default of 16, as evidenced by config@1 and defaults@1.\", \"uses\": [\"config@1\", \"defaults@1\"]}"
+        }
+      ],
+      "signals": [],
+      "status": "accepted",
+      "new_events": [],
+      "memory": {
+        "history": [
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "output",
+            "value": "stdout",
+            "evidence": [
+              "examples/gcn.py:109-111"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": []
+          },
+          {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        ],
+        "draft": {
+          "entry": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "entry",
+            "value": "examples/gcn.py",
+            "evidence": [
+              "examples/gcn.py:12-18"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 1,
+            "depends": []
+          },
+          "defaults": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "defaults",
+            "value": 16,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 2,
+            "depends": []
+          },
+          "config": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "config",
+            "value": 8,
+            "evidence": [
+              "examples/gcn.py:14-20"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 3,
+            "depends": [
+              "defaults@1"
+            ]
+          },
+          "data": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "data",
+            "value": "Planetoid",
+            "evidence": [
+              "examples/gcn.py:32-38",
+              "examples/gcn.py:33-39"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 4,
+            "depends": []
+          },
+          "preprocess": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "preprocess",
+            "value": "NormalizeFeatures",
+            "evidence": [
+              "examples/gcn.py:32-38"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 5,
+            "depends": [
+              "data@1"
+            ]
+          },
+          "model": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "model",
+            "value": "GCN",
+            "evidence": [
+              "examples/gcn.py:47-53"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 7,
+            "depends": [
+              "config@1"
+            ]
+          },
+          "loss": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "loss",
+            "value": "cross_entropy",
+            "evidence": [
+              "examples/gcn.py:79-85"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 9,
+            "depends": []
+          },
+          "output": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "output",
+            "value": "stdout",
+            "evidence": [
+              "examples/gcn.py:109-111"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 11,
+            "depends": []
+          },
+          "launch": {
+            "scope": "767ddba738b9203640c7b94279afaf7cfe210e1e:pyg-norm",
+            "key": "launch",
+            "value": "config_probe",
+            "evidence": [
+              "probe:1-1"
+            ],
+            "state": "verified",
+            "version": 1,
+            "step": 13,
+            "depends": [
+              "entry@1",
+              "config@1"
+            ]
+          }
+        },
+        "notes": [
+          {
+            "note": "The hidden_channels parameter is set to 8 via the command-line argument, overriding the default value of 16.",
+            "uses": [
+              "config@1",
+              "defaults@1"
+            ]
+          },
+          {
+            "note": "The CLI argument --hidden_channels 8 overrides the script default of 16, as evidenced by config@1 and defaults@1.",
+            "uses": [
+              "config@1",
+              "defaults@1"
+            ]
+          }
+        ],
+        "events": [
+          {
+            "type": "confirm",
+            "ref": "entry@1",
+            "step": 1
+          },
+          {
+            "type": "confirm",
+            "ref": "defaults@1",
+            "step": 2
+          },
+          {
+            "type": "confirm",
+            "ref": "config@1",
+            "step": 3
+          },
+          {
+            "type": "confirm",
+            "ref": "data@1",
+            "step": 4
+          },
+          {
+            "type": "confirm",
+            "ref": "preprocess@1",
+            "step": 5
+          },
+          {
+            "type": "unresolved",
+            "key": "batch",
+            "state": "proposed",
+            "value": null,
+            "reason": "missing_value",
+            "step": 6
+          },
+          {
+            "type": "confirm",
+            "ref": "model@1",
+            "step": 7
+          },
+          {
+            "type": "unresolved",
+            "key": "forward",
+            "state": "proposed",
+            "value": "message_passing",
+            "reason": "missing_evidence",
+            "step": 8
+          },
+          {
+            "type": "confirm",
+            "ref": "loss@1",
+            "step": 9
+          },
+          {
+            "type": "unresolved",
+            "key": "loop",
+            "state": "proposed",
+            "value": "Adam",
+            "reason": "missing_evidence",
+            "step": 10
+          },
+          {
+            "type": "confirm",
+            "ref": "output@1",
+            "step": 11
+          },
+          {
+            "type": "unresolved",
+            "key": "method",
+            "state": "proposed",
+            "value": "active,active",
+            "reason": "missing_paper_or_code",
+            "step": 12
+          },
+          {
+            "type": "confirm",
+            "ref": "launch@1",
+            "step": 13
+          }
+        ]
+      }
+    }
+  ],
+  "evidence": {
+    "examples/gcn.py:12-18": {
+      "path": "examples/gcn.py",
+      "start": 12,
+      "end": 18,
+      "text": "12: from torch_geometric.nn import GCNConv\n13: \n14: parser = argparse.ArgumentParser()\n15: parser.add_argument('--dataset', type=str, default='Cora')\n16: parser.add_argument('--hidden_channels', type=int, default=16)\n17: parser.add_argument('--lr', type=float, default=0.01)\n18: parser.add_argument('--epochs', type=int, default=200)",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L12-L18"
+    },
+    "examples/gcn.py:14-20": {
+      "path": "examples/gcn.py",
+      "start": 14,
+      "end": 20,
+      "text": "14: parser = argparse.ArgumentParser()\n15: parser.add_argument('--dataset', type=str, default='Cora')\n16: parser.add_argument('--hidden_channels', type=int, default=16)\n17: parser.add_argument('--lr', type=float, default=0.01)\n18: parser.add_argument('--epochs', type=int, default=200)\n19: parser.add_argument('--use_gdc', action='store_true', help='Use GDC')\n20: parser.add_argument('--wandb', action='store_true', help='Track experiment')",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L14-L20"
+    },
+    "examples/gcn.py:13-19": {
+      "path": "examples/gcn.py",
+      "start": 13,
+      "end": 19,
+      "text": "13: \n14: parser = argparse.ArgumentParser()\n15: parser.add_argument('--dataset', type=str, default='Cora')\n16: parser.add_argument('--hidden_channels', type=int, default=16)\n17: parser.add_argument('--lr', type=float, default=0.01)\n18: parser.add_argument('--epochs', type=int, default=200)\n19: parser.add_argument('--use_gdc', action='store_true', help='Use GDC')",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L13-L19"
+    },
+    "examples/gcn.py:17-23": {
+      "path": "examples/gcn.py",
+      "start": 17,
+      "end": 23,
+      "text": "17: parser.add_argument('--lr', type=float, default=0.01)\n18: parser.add_argument('--epochs', type=int, default=200)\n19: parser.add_argument('--use_gdc', action='store_true', help='Use GDC')\n20: parser.add_argument('--wandb', action='store_true', help='Track experiment')\n21: args = parser.parse_args()\n22: \n23: device = torch_geometric.device('auto')",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L17-L23"
+    },
+    "examples/gcn.py:35-41": {
+      "path": "examples/gcn.py",
+      "start": 35,
+      "end": 41,
+      "text": "35: data = dataset[0].to(device)\n36: \n37: if args.use_gdc:\n38:     transform = T.GDC(\n39:         self_loop_weight=1,\n40:         normalization_in='sym',\n41:         normalization_out='col',",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L35-L41"
+    },
+    "examples/gcn.py:24-30": {
+      "path": "examples/gcn.py",
+      "start": 24,
+      "end": 30,
+      "text": "24: \n25: init_wandb(\n26:     name=f'GCN-{args.dataset}',\n27:     lr=args.lr,\n28:     epochs=args.epochs,\n29:     hidden_channels=args.hidden_channels,\n30:     device=device,",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L24-L30"
+    },
+    "examples/gcn.py:32-38": {
+      "path": "examples/gcn.py",
+      "start": 32,
+      "end": 38,
+      "text": "32: \n33: path = osp.join(osp.dirname(osp.realpath(__file__)), '..', 'data', 'Planetoid')\n34: dataset = Planetoid(path, args.dataset, transform=T.NormalizeFeatures())\n35: data = dataset[0].to(device)\n36: \n37: if args.use_gdc:\n38:     transform = T.GDC(",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L32-L38"
+    },
+    "examples/gcn.py:33-39": {
+      "path": "examples/gcn.py",
+      "start": 33,
+      "end": 39,
+      "text": "33: path = osp.join(osp.dirname(osp.realpath(__file__)), '..', 'data', 'Planetoid')\n34: dataset = Planetoid(path, args.dataset, transform=T.NormalizeFeatures())\n35: data = dataset[0].to(device)\n36: \n37: if args.use_gdc:\n38:     transform = T.GDC(\n39:         self_loop_weight=1,",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L33-L39"
+    },
+    "examples/gcn.py:36-42": {
+      "path": "examples/gcn.py",
+      "start": 36,
+      "end": 42,
+      "text": "36: \n37: if args.use_gdc:\n38:     transform = T.GDC(\n39:         self_loop_weight=1,\n40:         normalization_in='sym',\n41:         normalization_out='col',\n42:         diffusion_kwargs=dict(method='ppr', alpha=0.05),",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L36-L42"
+    },
+    "examples/gcn.py:44-50": {
+      "path": "examples/gcn.py",
+      "start": 44,
+      "end": 50,
+      "text": "44:         exact=True,\n45:     )\n46:     data = transform(data)\n47: \n48: \n49: class GCN(torch.nn.Module):\n50:     def __init__(self, in_channels, hidden_channels, out_channels):",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L44-L50"
+    },
+    "examples/gcn.py:78-84": {
+      "path": "examples/gcn.py",
+      "start": 78,
+      "end": 84,
+      "text": "78:     model.train()\n79:     optimizer.zero_grad()\n80:     out = model(data.x, data.edge_index, data.edge_attr)\n81:     loss = F.cross_entropy(out[data.train_mask], data.y[data.train_mask])\n82:     loss.backward()\n83:     optimizer.step()\n84:     return float(loss.detach())",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L78-L84"
+    },
+    "examples/gcn.py:79-85": {
+      "path": "examples/gcn.py",
+      "start": 79,
+      "end": 85,
+      "text": "79:     optimizer.zero_grad()\n80:     out = model(data.x, data.edge_index, data.edge_attr)\n81:     loss = F.cross_entropy(out[data.train_mask], data.y[data.train_mask])\n82:     loss.backward()\n83:     optimizer.step()\n84:     return float(loss.detach())\n85: ",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L79-L85"
+    },
+    "probe:1-1": {
+      "path": "probe",
+      "start": 1,
+      "end": 1,
+      "text": "1: {\"focus\": \"hidden_channels\", \"value\": 8, \"level\": \"config_probe\", \"method\": \"AST-derived option parsing in a controlled fixture\"}",
+      "url": null
+    },
+    "examples/gcn.py:47-53": {
+      "path": "examples/gcn.py",
+      "start": 47,
+      "end": 53,
+      "text": "47: \n48: \n49: class GCN(torch.nn.Module):\n50:     def __init__(self, in_channels, hidden_channels, out_channels):\n51:         super().__init__()\n52:         self.conv1 = GCNConv(in_channels, hidden_channels,\n53:                              normalize=not args.use_gdc)",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L47-L53"
+    },
+    "examples/gcn.py:52-58": {
+      "path": "examples/gcn.py",
+      "start": 52,
+      "end": 58,
+      "text": "52:         self.conv1 = GCNConv(in_channels, hidden_channels,\n53:                              normalize=not args.use_gdc)\n54:         self.conv2 = GCNConv(hidden_channels, out_channels,\n55:                              normalize=not args.use_gdc)\n56: \n57:     def forward(self, x, edge_index, edge_weight=None):\n58:         x = F.dropout(x, p=0.5, training=self.training)",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L52-L58"
+    },
+    "examples/gcn.py:57-63": {
+      "path": "examples/gcn.py",
+      "start": 57,
+      "end": 63,
+      "text": "57:     def forward(self, x, edge_index, edge_weight=None):\n58:         x = F.dropout(x, p=0.5, training=self.training)\n59:         x = self.conv1(x, edge_index, edge_weight).relu()\n60:         x = F.dropout(x, p=0.5, training=self.training)\n61:         x = self.conv2(x, edge_index, edge_weight)\n62:         return x\n63: ",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L57-L63"
+    },
+    "torch_geometric/nn/conv/gcn_conv.py:28-34": {
+      "path": "torch_geometric/nn/conv/gcn_conv.py",
+      "start": 28,
+      "end": 34,
+      "text": "28: \n29: @torch.jit._overload\n30: def gcn_norm(  # noqa: F811\n31:         edge_index, edge_weight, num_nodes, improved, add_self_loops, flow,\n32:         dtype):\n33:     # type: (Tensor, OptTensor, Optional[int], bool, bool, str, Optional[int]) -> OptPairTensor  # noqa\n34:     pass",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/torch_geometric/nn/conv/gcn_conv.py#L28-L34"
+    },
+    "examples/gcn.py:69-75": {
+      "path": "examples/gcn.py",
+      "start": 69,
+      "end": 75,
+      "text": "69: ).to(device)\n70: \n71: optimizer = torch.optim.Adam([\n72:     dict(params=model.conv1.parameters(), weight_decay=5e-4),\n73:     dict(params=model.conv2.parameters(), weight_decay=0)\n74: ], lr=args.lr)  # Only perform weight-decay on first convolution.\n75: ",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L69-L75"
+    },
+    "examples/gcn.py:81-87": {
+      "path": "examples/gcn.py",
+      "start": 81,
+      "end": 87,
+      "text": "81:     loss = F.cross_entropy(out[data.train_mask], data.y[data.train_mask])\n82:     loss.backward()\n83:     optimizer.step()\n84:     return float(loss.detach())\n85: \n86: \n87: @torch.no_grad()",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L81-L87"
+    },
+    "examples/gcn.py:109-111": {
+      "path": "examples/gcn.py",
+      "start": 109,
+      "end": 111,
+      "text": "109:         test_acc = tmp_test_acc\n110:     log(Epoch=epoch, Loss=loss, Train=train_acc, Val=val_acc, Test=test_acc)\n111: print(f'Median time per epoch: {torch.tensor(times).median():.4f}s')",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L109-L111"
+    },
+    "examples/gcn.py:96-102": {
+      "path": "examples/gcn.py",
+      "start": 96,
+      "end": 102,
+      "text": "96: \n97: \n98: best_val_acc = test_acc = 0\n99: times = []\n100: for epoch in range(1, args.epochs + 1):\n101:     start = time.time()\n102:     loss = train()",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L96-L102"
+    },
+    "paper:1-2": {
+      "path": "paper",
+      "start": 1,
+      "end": 2,
+      "text": "1: 1. A graph convolution aggregates neighbor messages.\n2: 2. The layer computes symmetric degree normalization on the adjacency.",
+      "url": null
+    },
+    "torch_geometric/transforms/gdc.py:23-29": {
+      "path": "torch_geometric/transforms/gdc.py",
+      "start": 23,
+      "end": 29,
+      "text": "23:     r\"\"\"Processes the graph via Graph Diffusion Convolution (GDC) from the\n24:     `\"Diffusion Improves Graph Learning\" <https://arxiv.org/abs/1911.05485>`_\n25:     paper (functional name: :obj:`gdc`).\n26: \n27:     .. note::\n28: \n29:         The paper offers additional advice on how to choose the",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/torch_geometric/transforms/gdc.py#L23-L29"
+    },
+    "examples/gcn.py:51-57": {
+      "path": "examples/gcn.py",
+      "start": 51,
+      "end": 57,
+      "text": "51:         super().__init__()\n52:         self.conv1 = GCNConv(in_channels, hidden_channels,\n53:                              normalize=not args.use_gdc)\n54:         self.conv2 = GCNConv(hidden_channels, out_channels,\n55:                              normalize=not args.use_gdc)\n56: \n57:     def forward(self, x, edge_index, edge_weight=None):",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L51-L57"
+    },
+    "torch_geometric/nn/conv/gcn_conv.py:261-267": {
+      "path": "torch_geometric/nn/conv/gcn_conv.py",
+      "start": 261,
+      "end": 267,
+      "text": "261: \n262:         # propagate_type: (x: Tensor, edge_weight: OptTensor)\n263:         out = self.propagate(edge_index, x=x, edge_weight=edge_weight)\n264: \n265:         if self.bias is not None:\n266:             out = out + self.bias\n267: ",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/torch_geometric/nn/conv/gcn_conv.py#L261-L267"
+    },
+    "examples/gcn.py:19-25": {
+      "path": "examples/gcn.py",
+      "start": 19,
+      "end": 25,
+      "text": "19: parser.add_argument('--use_gdc', action='store_true', help='Use GDC')\n20: parser.add_argument('--wandb', action='store_true', help='Track experiment')\n21: args = parser.parse_args()\n22: \n23: device = torch_geometric.device('auto')\n24: \n25: init_wandb(",
+      "url": "https://github.com/pyg-team/pytorch_geometric/blob/767ddba738b9203640c7b94279afaf7cfe210e1e/examples/gcn.py#L19-L25"
+    }
+  },
+  "snapshot_steps": [
+    3,
+    6,
+    9,
+    12,
+    15
+  ],
+  "switches": [],
+  "selected_flash": "deepseek-v4.1-flash-1017",
+  "completed": true,
+  "digest": "03434a6f163c0ea734a7e68c991b763b5adf20f5b6f37a52f1cc280fe7224971"
+}

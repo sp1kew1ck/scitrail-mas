@@ -17,6 +17,8 @@ uv run --no-sync python -m scitrail aggregate --split formal --out runs/formal -
 
 用例与代码快照说明见 [bench/README.md](bench/README.md)。每个组的轨迹目录保存在 `runs/formal/<mode>/`。组级 `trace.json` 汇总阶段分派和事件，详细的可见源码、原始模型回复、版本快照和输出文档见每例目录。开发轨迹单独存放。汇总的每例分数可由评分器重新计算。
 
+课程报告、PPT、图表和独立计时彩排记录见 [submission](submission/README.md)。故障案例可从报告中的路径定位到具体阶段。例如 [配置修订后的陈旧关系图](runs/formal/ablation/nano-resume/architecture.mmd) 和 [Transformer 论文映射](runs/formal/mixed/wlm-override/trace.json)。
+
 ## 实际运行
 
 本地服务默认在 `http://127.0.0.1:27878/v1` 提供 `qwen3.8-27b`。可通过 `SCITRAIL_LOCAL_URL` 修改本地端点。强模型默认按 `deepseek-v4.1-flash-1017`、`deepseek-v4.1-flash-1214` 的顺序使用。先在运行进程中设置 `DASHSCOPE_API_KEY`，并确认账户额度。每款云模型的额度上限由 `--limit` 指定，默认 1,000,000 Token。各次运行使用同一个 `--ledger` 可共享额度记录。

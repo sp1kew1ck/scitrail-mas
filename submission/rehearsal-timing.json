@@ -1,0 +1,45 @@
+{
+  "Rate": 0,
+  "SpeechSeconds": 336.56000000000006,
+  "TransitionSeconds": 18,
+  "TotalSeconds": 354.6,
+  "Slides": [
+    {
+      "Slide": 1,
+      "Title": "开场",
+      "Seconds": 38.36
+    },
+    {
+      "Slide": 2,
+      "Title": "任务与用例",
+      "Seconds": 45.32
+    },
+    {
+      "Slide": 3,
+      "Title": "协作机制",
+      "Seconds": 48.6
+    },
+    {
+      "Slide": 4,
+      "Title": "实验对照",
+      "Seconds": 39.83
+    },
+    {
+      "Slide": 5,
+      "Title": "主要结果",
+      "Seconds": 37.8
+    },
+    {
+      "Slide": 6,
+      "Title": "失败复盘",
+      "Seconds": 93.3
+    },
+    {
+      "Slide": 7,
+      "Title": "总结",
+      "Seconds": 33.35
+    }
+  ],
+  "Method": "Independent Windows SAPI Mandarin speech rehearsal; adds three seconds between slides.",
+  "Timestamp": "2026-12-18T18:01:56+08:00"
+}
