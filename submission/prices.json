@@ -1,0 +1,11 @@
+{
+  "currency": "CNY",
+  "unit": "per 1000000 tokens",
+  "reference": "https://help.aliyun.com/zh/model-studio/model-pricing",
+  "basis": "Alibaba Cloud Model Studio public China Beijing peak list tariff, full input rate applied to cached input for a standardized upper estimate",
+  "verified_on": "2026-12-18",
+  "models": {
+    "deepseek-v4.1-flash-1017": {"input": 2, "cached_input": 2, "output": 8},
+    "deepseek-v4.1-flash-1214": {"input": 2, "cached_input": 2, "output": 8}
+  }
+}
